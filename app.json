@@ -1,51 +1,41 @@
 {
-  "atualizado_em": "03/12/2026 10:14",
+  "atualizado_em": "04/12/2026 05:18",
   "evento": {
     "nome": "Lexus Pipe Masters",
     "id": "446",
     "inicio": "2026-12-08",
     "fim": "2026-12-20"
   },
-  "call": null,
+  "call": "08/12 às 14:30",
   "transmissao": {
     "youtube": "https://www.youtube.com/@wsl/live",
     "site": "https://www.worldsurfleague.com/watch",
     "tv": "sportv4"
   },
   "status_wsl": "Upcoming",
-  "status_msg": "Dec 8 - Dec 20",
-  "situacao": "aguardando",
-  "call_data": null,
+  "status_msg": "First Call during Dawn Patrol •Dec 8•7:30 AM HST",
+  "situacao": "call",
+  "call_data": "2026-12-08",
   "passo_estimado_min": 39,
   "dias": [
-    {
-      "data": "2026-12-03",
-      "dia": "03",
-      "mes": "12",
-      "semana": "Qui",
-      "estado": "previsto",
-      "qtd": 15,
-      "evento": "Lexus Pipe Masters",
-      "hoje": true
-    },
     {
       "data": "2026-12-04",
       "dia": "04",
       "mes": "12",
       "semana": "Sex",
-      "estado": "previsto",
-      "qtd": 15,
-      "evento": "Lexus Pipe Masters",
-      "hoje": false
+      "estado": "vazio",
+      "qtd": 0,
+      "evento": null,
+      "hoje": true
     },
     {
       "data": "2026-12-05",
       "dia": "05",
       "mes": "12",
       "semana": "Sab",
-      "estado": "previsto",
-      "qtd": 15,
-      "evento": "Lexus Pipe Masters",
+      "estado": "vazio",
+      "qtd": 0,
+      "evento": null,
       "hoje": false
     },
     {
@@ -53,9 +43,9 @@
       "dia": "06",
       "mes": "12",
       "semana": "Dom",
-      "estado": "previsto",
-      "qtd": 13,
-      "evento": "Lexus Pipe Masters",
+      "estado": "vazio",
+      "qtd": 0,
+      "evento": null,
       "hoje": false
     },
     {
@@ -73,9 +63,9 @@
       "dia": "08",
       "mes": "12",
       "semana": "Ter",
-      "estado": "vazio",
-      "qtd": 0,
-      "evento": null,
+      "estado": "call",
+      "qtd": 14,
+      "evento": "Lexus Pipe Masters",
       "hoje": false
     },
     {
@@ -83,9 +73,9 @@
       "dia": "09",
       "mes": "12",
       "semana": "Qua",
-      "estado": "vazio",
-      "qtd": 0,
-      "evento": null,
+      "estado": "previsto",
+      "qtd": 15,
+      "evento": "Lexus Pipe Masters",
       "hoje": false
     },
     {
@@ -93,9 +83,9 @@
       "dia": "10",
       "mes": "12",
       "semana": "Qui",
-      "estado": "vazio",
-      "qtd": 0,
-      "evento": null,
+      "estado": "previsto",
+      "qtd": 15,
+      "evento": "Lexus Pipe Masters",
       "hoje": false
     },
     {
@@ -103,9 +93,9 @@
       "dia": "11",
       "mes": "12",
       "semana": "Sex",
-      "estado": "vazio",
-      "qtd": 0,
-      "evento": null,
+      "estado": "previsto",
+      "qtd": 14,
+      "evento": "Lexus Pipe Masters",
       "hoje": false
     },
     {
@@ -163,6 +153,16 @@
       "dia": "17",
       "mes": "12",
       "semana": "Qui",
+      "estado": "vazio",
+      "qtd": 0,
+      "evento": null,
+      "hoje": false
+    },
+    {
+      "data": "2026-12-18",
+      "dia": "18",
+      "mes": "12",
+      "semana": "Sex",
       "estado": "vazio",
       "qtd": 0,
       "evento": null,
@@ -620,11 +620,11 @@
     ],
     "replay": null,
     "definida": true,
-    "data": "2026-12-03",
-    "dia_rotulo": "03/12",
-    "horario": null,
-    "quando": "aguardando call",
-    "estado": "aguardando_call"
+    "data": "2026-12-08",
+    "dia_rotulo": "08/12",
+    "horario": "15:09",
+    "quando": "15:09",
+    "estado": "com_horario"
   },
   "baterias": [
     {
@@ -653,11 +653,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "15:09",
+      "quando": "15:09",
+      "estado": "com_horario"
     },
     {
       "id": "114896",
@@ -685,11 +685,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "14:30",
+      "quando": "14:30",
+      "estado": "com_horario"
     },
     {
       "id": "115080",
@@ -717,11 +717,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "16:27",
+      "quando": "16:27",
+      "estado": "com_horario"
     },
     {
       "id": "114897",
@@ -749,11 +749,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "15:48",
+      "quando": "15:48",
+      "estado": "com_horario"
     },
     {
       "id": "115081",
@@ -781,11 +781,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "17:45",
+      "quando": "17:45",
+      "estado": "com_horario"
     },
     {
       "id": "114898",
@@ -813,11 +813,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "17:06",
+      "quando": "17:06",
+      "estado": "com_horario"
     },
     {
       "id": "115082",
@@ -845,11 +845,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "19:03",
+      "quando": "19:03",
+      "estado": "com_horario"
     },
     {
       "id": "114899",
@@ -877,11 +877,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "18:24",
+      "quando": "18:24",
+      "estado": "com_horario"
     },
     {
       "id": "115083",
@@ -909,11 +909,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "19:42",
+      "quando": "19:42",
+      "estado": "com_horario"
     },
     {
       "id": "115084",
@@ -941,11 +941,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "20:21",
+      "quando": "20:21",
+      "estado": "com_horario"
     },
     {
       "id": "115085",
@@ -973,11 +973,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "21:00",
+      "quando": "21:00",
+      "estado": "com_horario"
     },
     {
       "id": "115086",
@@ -1005,11 +1005,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "21:39",
+      "quando": "21:39",
+      "estado": "com_horario"
     },
     {
       "id": "115087",
@@ -1037,11 +1037,11 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "22:57",
+      "quando": "22:57",
+      "estado": "com_horario"
     },
     {
       "id": "114900",
@@ -1069,11 +1069,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-08",
+      "dia_rotulo": "08/12",
+      "horario": "22:18",
+      "quando": "22:18",
+      "estado": "com_horario"
     },
     {
       "id": "115088",
@@ -1101,8 +1101,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1133,8 +1133,8 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-03",
-      "dia_rotulo": "03/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1165,8 +1165,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1197,8 +1197,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1229,8 +1229,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1261,8 +1261,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1293,8 +1293,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1325,8 +1325,8 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1357,8 +1357,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1389,8 +1389,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1421,8 +1421,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1453,8 +1453,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1485,8 +1485,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1517,8 +1517,8 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1549,8 +1549,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1581,8 +1581,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-04",
-      "dia_rotulo": "04/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1613,8 +1613,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1645,8 +1645,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1677,8 +1677,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1709,8 +1709,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1741,8 +1741,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1773,8 +1773,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1805,8 +1805,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1837,8 +1837,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1869,8 +1869,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1901,8 +1901,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1933,8 +1933,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1965,8 +1965,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1997,8 +1997,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2029,8 +2029,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2061,8 +2061,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2093,8 +2093,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-05",
-      "dia_rotulo": "05/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2125,8 +2125,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2157,8 +2157,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2189,8 +2189,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2221,8 +2221,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2253,8 +2253,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2285,8 +2285,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2317,8 +2317,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2349,8 +2349,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2381,8 +2381,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2413,8 +2413,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2445,8 +2445,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2477,8 +2477,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-06",
-      "dia_rotulo": "06/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
