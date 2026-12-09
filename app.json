@@ -1,21 +1,21 @@
 {
-  "atualizado_em": "09/12/2026 04:07",
+  "atualizado_em": "09/12/2026 19:22",
   "evento": {
     "nome": "Lexus Pipe Masters",
     "id": "446",
     "inicio": "2026-12-08",
     "fim": "2026-12-20"
   },
-  "call": "09/12 às 14:30",
+  "call": null,
   "transmissao": {
     "youtube": "https://www.youtube.com/@wsl/live",
     "site": "https://www.worldsurfleague.com/watch",
     "tv": "sportv4"
   },
-  "status_wsl": "Standby",
-  "status_msg": "Next Call •Dec 9•7:30 AM HST",
-  "situacao": "call",
-  "call_data": "2026-12-09",
+  "status_wsl": "Live",
+  "status_msg": "Heat in the Water • Men's Trials Men • Heat 1",
+  "situacao": "ao_vivo",
+  "call_data": null,
   "passo_estimado_min": 39,
   "dias": [
     {
@@ -24,7 +24,7 @@
       "mes": "12",
       "semana": "Qua",
       "estado": "call",
-      "qtd": 14,
+      "qtd": 7,
       "evento": "Lexus Pipe Masters",
       "hoje": true
     },
@@ -54,7 +54,7 @@
       "mes": "12",
       "semana": "Sab",
       "estado": "previsto",
-      "qtd": 14,
+      "qtd": 1,
       "evento": "Lexus Pipe Masters",
       "hoje": false
     },
@@ -593,28 +593,27 @@
       }
     ]
   },
-  "ao_vivo": null,
-  "proxima": {
-    "id": "115079",
-    "genero": "F",
+  "ao_vivo": {
+    "id": "114896",
+    "genero": "M",
     "rodada": "Rodada 1",
     "rodada_wsl": "Round 1",
     "rodada_num": 1,
     "numero": 1,
-    "status": "aguardando",
+    "status": "ao_vivo",
     "surfistas": [
       {
-        "nome": "Alyssa Spencer",
-        "pais": "USA",
+        "nome": "Matthew McGillivray",
+        "pais": "RSA",
         "nota": null,
         "colete": "red",
         "avancou": false
       },
       {
-        "nome": "Stephanie Gilmore",
-        "pais": "AUS",
+        "nome": "Event seed #36",
+        "pais": null,
         "nota": null,
-        "colete": "blue",
+        "colete": "green",
         "avancou": false
       }
     ],
@@ -622,41 +621,101 @@
     "definida": true,
     "data": "2026-12-09",
     "dia_rotulo": "09/12",
-    "horario": "15:09",
-    "quando": "15:09",
+    "horario": "19:22",
+    "quando": "agora",
+    "estado": "com_horario"
+  },
+  "proxima": {
+    "id": "116216",
+    "genero": "F",
+    "rodada": "Trials Men",
+    "rodada_wsl": "Trials Men",
+    "rodada_num": 1,
+    "numero": 1,
+    "status": "aguardando",
+    "surfistas": [
+      {
+        "nome": "John John Florence",
+        "pais": null,
+        "nota": "8.83",
+        "colete": "red",
+        "avancou": false
+      },
+      {
+        "nome": "Makana Pang",
+        "pais": null,
+        "nota": "0.57",
+        "colete": "blue",
+        "avancou": false
+      },
+      {
+        "nome": "Ian Gentil",
+        "pais": null,
+        "nota": null,
+        "colete": "white",
+        "avancou": false
+      },
+      {
+        "nome": "Shion Crawford",
+        "pais": null,
+        "nota": "5.67",
+        "colete": "green",
+        "avancou": false
+      }
+    ],
+    "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-1-of-the-lexus-pipe-masters?jointEventId=446",
+    "definida": true,
+    "data": "2026-12-09",
+    "dia_rotulo": "09/12",
+    "horario": "21:58",
+    "quando": "21:58",
     "estado": "com_horario"
   },
   "baterias": [
     {
-      "id": "115079",
+      "id": "116216",
       "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
+      "rodada": "Trials Men",
+      "rodada_wsl": "Trials Men",
       "rodada_num": 1,
       "numero": 1,
       "status": "aguardando",
       "surfistas": [
         {
-          "nome": "Alyssa Spencer",
-          "pais": "USA",
-          "nota": null,
+          "nome": "John John Florence",
+          "pais": null,
+          "nota": "8.83",
           "colete": "red",
           "avancou": false
         },
         {
-          "nome": "Stephanie Gilmore",
-          "pais": "AUS",
-          "nota": null,
+          "nome": "Makana Pang",
+          "pais": null,
+          "nota": "0.57",
           "colete": "blue",
+          "avancou": false
+        },
+        {
+          "nome": "Ian Gentil",
+          "pais": null,
+          "nota": null,
+          "colete": "white",
+          "avancou": false
+        },
+        {
+          "nome": "Shion Crawford",
+          "pais": null,
+          "nota": "5.67",
+          "colete": "green",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-1-of-the-lexus-pipe-masters?jointEventId=446",
       "definida": true,
       "data": "2026-12-09",
       "dia_rotulo": "09/12",
-      "horario": "15:09",
-      "quando": "15:09",
+      "horario": "21:58",
+      "quando": "21:58",
       "estado": "com_horario"
     },
     {
@@ -666,7 +725,7 @@
       "rodada_wsl": "Round 1",
       "rodada_num": 1,
       "numero": 1,
-      "status": "aguardando",
+      "status": "ao_vivo",
       "surfistas": [
         {
           "nome": "Matthew McGillivray",
@@ -679,7 +738,7 @@
           "nome": "Event seed #36",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -687,40 +746,8 @@
       "definida": true,
       "data": "2026-12-09",
       "dia_rotulo": "09/12",
-      "horario": "14:30",
-      "quando": "14:30",
-      "estado": "com_horario"
-    },
-    {
-      "id": "115080",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 2,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Anat Lelior",
-          "pais": "ISR",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Brisa Hennessy",
-          "pais": "CRC",
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": true,
-      "data": "2026-12-09",
-      "dia_rotulo": "09/12",
-      "horario": "16:27",
-      "quando": "16:27",
+      "horario": "19:22",
+      "quando": "agora",
       "estado": "com_horario"
     },
     {
@@ -736,14 +763,14 @@
           "nome": "Luke Thompson",
           "pais": "RSA",
           "nota": null,
-          "colete": "red",
+          "colete": "blue",
           "avancou": false
         },
         {
           "nome": "Oscar Berry",
           "pais": "AUS",
           "nota": null,
-          "colete": "blue",
+          "colete": "white",
           "avancou": false
         }
       ],
@@ -751,40 +778,8 @@
       "definida": true,
       "data": "2026-12-09",
       "dia_rotulo": "09/12",
-      "horario": "15:48",
-      "quando": "15:48",
-      "estado": "com_horario"
-    },
-    {
-      "id": "115081",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 3,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Yolanda Hopkins",
-          "pais": "POR",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Vahine Fierro",
-          "pais": "FRA",
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": true,
-      "data": "2026-12-09",
-      "dia_rotulo": "09/12",
-      "horario": "17:45",
-      "quando": "17:45",
+      "horario": "20:01",
+      "quando": "20:01",
       "estado": "com_horario"
     },
     {
@@ -807,7 +802,7 @@
           "nome": "Event seed #34",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -815,40 +810,8 @@
       "definida": true,
       "data": "2026-12-09",
       "dia_rotulo": "09/12",
-      "horario": "17:06",
-      "quando": "17:06",
-      "estado": "com_horario"
-    },
-    {
-      "id": "115082",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 4,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Tyler Wright",
-          "pais": "AUS",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Sally Fitzgibbons",
-          "pais": "AUS",
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": true,
-      "data": "2026-12-09",
-      "dia_rotulo": "09/12",
-      "horario": "19:03",
-      "quando": "19:03",
+      "horario": "20:40",
+      "quando": "20:40",
       "estado": "com_horario"
     },
     {
@@ -864,14 +827,14 @@
           "nome": "Joel Vaughan",
           "pais": "AUS",
           "nota": null,
-          "colete": "red",
+          "colete": "blue",
           "avancou": false
         },
         {
           "nome": "Event seed #35",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -879,168 +842,8 @@
       "definida": true,
       "data": "2026-12-09",
       "dia_rotulo": "09/12",
-      "horario": "18:24",
-      "quando": "18:24",
-      "estado": "com_horario"
-    },
-    {
-      "id": "115083",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 5,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Caroline Marks",
-          "pais": "USA",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Bella Kenworthy",
-          "pais": "USA",
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": true,
-      "data": "2026-12-09",
-      "dia_rotulo": "09/12",
-      "horario": "19:42",
-      "quando": "19:42",
-      "estado": "com_horario"
-    },
-    {
-      "id": "115084",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 6,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Nadia Erostarbe",
-          "pais": "ESP",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Francisca Veselko",
-          "pais": "POR",
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": true,
-      "data": "2026-12-09",
-      "dia_rotulo": "09/12",
-      "horario": "20:21",
-      "quando": "20:21",
-      "estado": "com_horario"
-    },
-    {
-      "id": "115085",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 7,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Bettylou Sakura Johnson",
-          "pais": "HAW",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Event seed #23",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": true,
-      "data": "2026-12-09",
-      "dia_rotulo": "09/12",
-      "horario": "21:00",
-      "quando": "21:00",
-      "estado": "com_horario"
-    },
-    {
-      "id": "115086",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 8,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Isabella Nichols",
-          "pais": "AUS",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Event seed #24",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": true,
-      "data": "2026-12-09",
-      "dia_rotulo": "09/12",
-      "horario": "21:39",
-      "quando": "21:39",
-      "estado": "com_horario"
-    },
-    {
-      "id": "115087",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 1,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Carissa Moore",
-          "pais": "HAW",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R1H2",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-09",
-      "dia_rotulo": "09/12",
-      "horario": "22:57",
-      "quando": "22:57",
+      "horario": "21:19",
+      "quando": "21:19",
       "estado": "com_horario"
     },
     {
@@ -1063,7 +866,7 @@
           "nome": "Rio Waida",
           "pais": "INA",
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -1071,41 +874,9 @@
       "definida": true,
       "data": "2026-12-09",
       "dia_rotulo": "09/12",
-      "horario": "22:18",
-      "quando": "22:18",
+      "horario": "22:37",
+      "quando": "22:37",
       "estado": "com_horario"
-    },
-    {
-      "id": "115088",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 2,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Erin Brooks",
-          "pais": "CAN",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R1H5",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
     },
     {
       "id": "114901",
@@ -1120,56 +891,24 @@
           "nome": "Jake Marshall",
           "pais": "USA",
           "nota": null,
-          "colete": "red",
+          "colete": "blue",
           "avancou": false
         },
         {
           "nome": "Alejo Muniz",
           "pais": "BRA",
           "nota": null,
-          "colete": "blue",
+          "colete": "white",
           "avancou": false
         }
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
-      "id": "115089",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 3,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Caitlin Simmers",
-          "pais": "USA",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R1H3",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "data": "2026-12-09",
+      "dia_rotulo": "09/12",
+      "horario": "23:16",
+      "quando": "23:16",
+      "estado": "com_horario"
     },
     {
       "id": "114902",
@@ -1191,39 +930,7 @@
           "nome": "vencedor da R1H1",
           "pais": null,
           "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
-      "id": "115090",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 4,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Luana Silva",
-          "pais": "BRA",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R1H7",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -1248,46 +955,14 @@
           "nome": "Morgan Cibilic",
           "pais": "AUS",
           "nota": null,
-          "colete": "red",
+          "colete": "blue",
           "avancou": false
         },
         {
           "nome": "vencedor da R1H2",
           "pais": null,
           "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
-      "id": "115091",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 5,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Molly Picklum",
-          "pais": "AUS",
-          "nota": null,
-          "colete": "yellow",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R1H1",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -1319,44 +994,12 @@
           "nome": "Mateus Herdy",
           "pais": "BRA",
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
-      "id": "115092",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 6,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Lakey Peterson",
-          "pais": "USA",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R1H8",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
       "data": "2026-12-10",
       "dia_rotulo": "10/12",
       "horario": null,
@@ -1376,46 +1019,14 @@
           "nome": "Filipe Toledo",
           "pais": "BRA",
           "nota": null,
-          "colete": "red",
+          "colete": "blue",
           "avancou": false
         },
         {
           "nome": "vencedor da R1H3",
           "pais": null,
           "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
-      "id": "115093",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 7,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Gabriela Bryan",
-          "pais": "HAW",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R1H4",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -1447,39 +1058,7 @@
           "nome": "vencedor da R1H4",
           "pais": null,
           "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
-      "id": "115094",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 8,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "Sawyer Lindblad",
-          "pais": "USA",
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R1H6",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -1504,14 +1083,14 @@
           "nome": "Joao Chianca",
           "pais": "BRA",
           "nota": null,
-          "colete": "red",
+          "colete": "blue",
           "avancou": false
         },
         {
           "nome": "Ramzi Boukhiam",
           "pais": "MAR",
           "nota": null,
-          "colete": "blue",
+          "colete": "white",
           "avancou": false
         }
       ],
@@ -1581,8 +1160,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-11",
-      "dia_rotulo": "11/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1613,8 +1192,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-11",
-      "dia_rotulo": "11/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1645,8 +1224,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-11",
-      "dia_rotulo": "11/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1677,8 +1256,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-11",
-      "dia_rotulo": "11/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1709,8 +1288,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-11",
-      "dia_rotulo": "11/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1741,8 +1320,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-11",
-      "dia_rotulo": "11/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1773,8 +1352,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-11",
-      "dia_rotulo": "11/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -1805,8 +1384,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-11",
-      "dia_rotulo": "11/12",
+      "data": "2026-12-10",
+      "dia_rotulo": "10/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2036,38 +1615,6 @@
       "estado": "aguardando_call"
     },
     {
-      "id": "115095",
-      "genero": "F",
-      "rodada": "Quartas de final",
-      "rodada_wsl": null,
-      "rodada_num": null,
-      "numero": 1,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "vencedor da R2H1",
-          "pais": null,
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R2H2",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
       "id": "114924",
       "genero": "M",
       "rodada": "Quartas de final",
@@ -2093,40 +1640,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
-      "id": "115096",
-      "genero": "F",
-      "rodada": "Quartas de final",
-      "rodada_wsl": null,
-      "rodada_num": null,
-      "numero": 2,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "vencedor da R2H3",
-          "pais": null,
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R2H4",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2157,40 +1672,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
-      "id": "115097",
-      "genero": "F",
-      "rodada": "Quartas de final",
-      "rodada_wsl": null,
-      "rodada_num": null,
-      "numero": 3,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "vencedor da R2H5",
-          "pais": null,
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R2H6",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2221,40 +1704,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
-      "id": "115098",
-      "genero": "F",
-      "rodada": "Quartas de final",
-      "rodada_wsl": null,
-      "rodada_num": null,
-      "numero": 4,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "vencedor da R2H7",
-          "pais": null,
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R2H8",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2285,40 +1736,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
-      "id": "115099",
-      "genero": "F",
-      "rodada": "Semifinal",
-      "rodada_wsl": null,
-      "rodada_num": null,
-      "numero": 1,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "vencedor da QFH1",
-          "pais": null,
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da QFH2",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2349,40 +1768,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
-      "id": "115100",
-      "genero": "F",
-      "rodada": "Semifinal",
-      "rodada_wsl": null,
-      "rodada_num": null,
-      "numero": 2,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "vencedor da QFH3",
-          "pais": null,
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da QFH4",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2413,40 +1800,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
-      "id": "115101",
-      "genero": "F",
-      "rodada": "Final",
-      "rodada_wsl": null,
-      "rodada_num": null,
-      "numero": 1,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "vencedor da SFH1",
-          "pais": null,
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da SFH2",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-12",
-      "dia_rotulo": "12/12",
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2477,6 +1832,98 @@
       ],
       "replay": null,
       "definida": false,
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
+    },
+    {
+      "id": "116519",
+      "genero": "F",
+      "rodada": "?",
+      "rodada_wsl": null,
+      "rodada_num": null,
+      "numero": 1,
+      "status": "aguardando",
+      "surfistas": [
+        {
+          "nome": "Eweleiula Wong",
+          "pais": null,
+          "nota": null,
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Moana Jones Wong",
+          "pais": null,
+          "nota": null,
+          "colete": "blue",
+          "avancou": false
+        },
+        {
+          "nome": "Vaihitimahana Inso",
+          "pais": null,
+          "nota": null,
+          "colete": "white",
+          "avancou": false
+        },
+        {
+          "nome": "Chesney Guinotte",
+          "pais": null,
+          "nota": null,
+          "colete": "green",
+          "avancou": false
+        }
+      ],
+      "replay": null,
+      "definida": true,
+      "data": "2026-12-11",
+      "dia_rotulo": "11/12",
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
+    },
+    {
+      "id": "116217",
+      "genero": "F",
+      "rodada": "?",
+      "rodada_wsl": null,
+      "rodada_num": null,
+      "numero": 2,
+      "status": "aguardando",
+      "surfistas": [
+        {
+          "nome": "Benji Brand",
+          "pais": null,
+          "nota": null,
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Luke Tema",
+          "pais": null,
+          "nota": null,
+          "colete": "blue",
+          "avancou": false
+        },
+        {
+          "nome": "Jackson Bunch",
+          "pais": null,
+          "nota": null,
+          "colete": "white",
+          "avancou": false
+        },
+        {
+          "nome": "Ezekiel Lau",
+          "pais": null,
+          "nota": null,
+          "colete": "green",
+          "avancou": false
+        }
+      ],
+      "replay": null,
+      "definida": true,
       "data": "2026-12-12",
       "dia_rotulo": "12/12",
       "horario": null,
