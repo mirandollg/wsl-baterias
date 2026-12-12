@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 17:30",
+  "atualizado_em": "12/12/2026 07:43",
   "evento": {
     "nome": "Lexus Pipe Masters",
     "id": "446",
@@ -19,16 +19,6 @@
   "passo_estimado_min": 39,
   "dias": [
     {
-      "data": "2026-12-11",
-      "dia": "11",
-      "mes": "12",
-      "semana": "Sex",
-      "estado": "vazio",
-      "qtd": 0,
-      "evento": null,
-      "hoje": true
-    },
-    {
       "data": "2026-12-12",
       "dia": "12",
       "mes": "12",
@@ -36,7 +26,7 @@
       "estado": "vazio",
       "qtd": 0,
       "evento": null,
-      "hoje": false
+      "hoje": true
     },
     {
       "data": "2026-12-13",
@@ -163,6 +153,16 @@
       "dia": "25",
       "mes": "12",
       "semana": "Sex",
+      "estado": "vazio",
+      "qtd": 0,
+      "evento": null,
+      "hoje": false
+    },
+    {
+      "data": "2026-12-26",
+      "dia": "26",
+      "mes": "12",
+      "semana": "Sab",
       "estado": "vazio",
       "qtd": 0,
       "evento": null,
