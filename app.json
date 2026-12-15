@@ -1,42 +1,32 @@
 {
-  "atualizado_em": "14/12/2026 23:46",
+  "atualizado_em": "15/12/2026 19:14",
   "evento": {
     "nome": "Lexus Pipe Masters",
     "id": "446",
     "inicio": "2026-12-08",
     "fim": "2026-12-20"
   },
-  "call": "15/12 às 14:30",
+  "call": null,
   "transmissao": {
     "youtube": "https://www.youtube.com/@wsl/live",
     "site": "https://www.worldsurfleague.com/watch",
     "tv": "sportv4"
   },
-  "status_wsl": "Standby",
-  "status_msg": "Off for the Day, Next Call •Dec 15•7:30 AM HST",
-  "situacao": "call",
-  "call_data": "2026-12-15",
+  "status_wsl": "Live",
+  "status_msg": "Heat in the Water • Women's Round 2 • Heat 3 & 4",
+  "situacao": "ao_vivo",
+  "call_data": null,
   "passo_estimado_min": 39,
   "dias": [
-    {
-      "data": "2026-12-14",
-      "dia": "14",
-      "mes": "12",
-      "semana": "Seg",
-      "estado": "vazio",
-      "qtd": 0,
-      "evento": null,
-      "hoje": true
-    },
     {
       "data": "2026-12-15",
       "dia": "15",
       "mes": "12",
       "semana": "Ter",
       "estado": "call",
-      "qtd": 14,
+      "qtd": 16,
       "evento": "Lexus Pipe Masters",
-      "hoje": false
+      "hoje": true
     },
     {
       "data": "2026-12-16",
@@ -64,7 +54,7 @@
       "mes": "12",
       "semana": "Sex",
       "estado": "previsto",
-      "qtd": 9,
+      "qtd": 7,
       "evento": "Lexus Pipe Masters",
       "hoje": false
     },
@@ -163,6 +153,16 @@
       "dia": "28",
       "mes": "12",
       "semana": "Seg",
+      "estado": "vazio",
+      "qtd": 0,
+      "evento": null,
+      "hoje": false
+    },
+    {
+      "data": "2026-12-29",
+      "dia": "29",
+      "mes": "12",
+      "semana": "Ter",
       "estado": "vazio",
       "qtd": 0,
       "evento": null,
@@ -432,189 +432,220 @@
     "feminino": [
       {
         "posicao": 1,
-        "nome": "Molly Picklum",
-        "pais": "AUS",
-        "pontos": "53,695",
-        "variacao": "-"
+        "nome": "Carissa Moore",
+        "pais": "HAW",
+        "pontos": "58,265",
+        "variacao": "1"
       },
       {
         "posicao": 2,
-        "nome": "Carissa Moore",
-        "pais": "HAW",
-        "pontos": "53,150",
-        "variacao": "-"
+        "nome": "Molly Picklum",
+        "pais": "AUS",
+        "pontos": "53,695",
+        "variacao": "1"
       },
       {
         "posicao": 3,
         "nome": "Caitlin Simmers",
         "pais": "USA",
-        "pontos": "49,610",
-        "variacao": "3"
+        "pontos": "50,610",
+        "variacao": "-"
       },
       {
         "posicao": 4,
         "nome": "Gabriela Bryan",
         "pais": "HAW",
-        "pontos": "46,865",
-        "variacao": "1"
+        "pontos": "47,865",
+        "variacao": "-"
       },
       {
         "posicao": 5,
         "nome": "Erin Brooks",
         "pais": "CAN",
-        "pontos": "44,745",
-        "variacao": "1"
+        "pontos": "45,745",
+        "variacao": "-"
       },
       {
         "posicao": 6,
         "nome": "Sawyer Lindblad",
         "pais": "USA",
-        "pontos": "44,055",
-        "variacao": "1"
+        "pontos": "45,055",
+        "variacao": "-"
       },
       {
         "posicao": 7,
         "nome": "Luana Silva",
         "pais": "BRA",
-        "pontos": "43,325",
+        "pontos": "44,325",
         "variacao": "-"
       },
       {
         "posicao": 8,
         "nome": "Lakey Peterson",
         "pais": "USA",
-        "pontos": "38,320",
+        "pontos": "39,320",
         "variacao": "-"
       },
       {
         "posicao": 9,
         "nome": "Isabella Nichols",
         "pais": "AUS",
-        "pontos": "36,770",
+        "pontos": "38,770",
         "variacao": "-"
       },
       {
         "posicao": 10,
-        "nome": "Bettylou Sakura Johnson",
-        "pais": "HAW",
-        "pontos": "30,660",
-        "variacao": "-"
+        "nome": "Caroline Marks",
+        "pais": "USA",
+        "pontos": "35,435",
+        "variacao": "2"
       },
       {
         "posicao": 11,
         "nome": "Nadia Erostarbe",
         "pais": "ESP",
-        "pontos": "30,660",
-        "variacao": "1"
+        "pontos": "32,660",
+        "variacao": "-"
       },
       {
         "posicao": 12,
-        "nome": "Caroline Marks",
-        "pais": "USA",
-        "pontos": "30,320",
-        "variacao": "1"
+        "nome": "Bettylou Sakura Johnson",
+        "pais": "HAW",
+        "pontos": "31,160",
+        "variacao": "2"
       },
       {
         "posicao": 13,
         "nome": "Tyler Wright",
         "pais": "AUS",
-        "pontos": "28,630",
+        "pontos": "30,630",
         "variacao": "-"
       },
       {
         "posicao": 14,
         "nome": "Yolanda Hopkins",
         "pais": "POR",
-        "pontos": "26,575",
+        "pontos": "28,575",
         "variacao": "-"
       },
       {
         "posicao": 15,
-        "nome": "Anat Lelior",
-        "pais": "ISR",
-        "pontos": "20,545",
-        "variacao": "-"
+        "nome": "Alyssa Spencer",
+        "pais": "USA",
+        "pontos": "22,170",
+        "variacao": "1"
       },
       {
         "posicao": 16,
-        "nome": "Alyssa Spencer",
-        "pais": "USA",
-        "pontos": "20,170",
-        "variacao": "-"
+        "nome": "Anat Lelior",
+        "pais": "ISR",
+        "pontos": "21,045",
+        "variacao": "1"
       },
       {
         "posicao": 17,
-        "nome": "Stephanie Gilmore",
-        "pais": "AUS",
-        "pontos": "19,000",
-        "variacao": "-"
+        "nome": "Brisa Hennessy",
+        "pais": "CRC",
+        "pontos": "20,085",
+        "variacao": "1"
       },
       {
         "posicao": 18,
-        "nome": "Brisa Hennessy",
-        "pais": "CRC",
-        "pontos": "18,085",
-        "variacao": "-"
+        "nome": "Stephanie Gilmore",
+        "pais": "AUS",
+        "pontos": "19,500",
+        "variacao": "1"
       },
       {
         "posicao": 19,
-        "nome": "Tya Zebrowski",
+        "nome": "Vahine Fierro",
         "pais": "FRA",
-        "pontos": "17,800",
-        "variacao": "-"
+        "pontos": "18,745",
+        "variacao": "1"
       },
       {
         "posicao": 20,
-        "nome": "Vahine Fierro",
+        "nome": "Tya Zebrowski",
         "pais": "FRA",
-        "pontos": "16,745",
-        "variacao": "-"
+        "pontos": "17,800",
+        "variacao": "1"
       },
       {
         "posicao": 21,
         "nome": "Sally Fitzgibbons",
         "pais": "AUS",
-        "pontos": "15,000",
+        "pontos": "15,500",
         "variacao": "-"
       },
       {
         "posicao": 22,
         "nome": "Bella Kenworthy",
         "pais": "USA",
-        "pontos": "14,745",
+        "pontos": "15,245",
         "variacao": "-"
       },
       {
         "posicao": 23,
         "nome": "Francisca Veselko",
         "pais": "POR",
-        "pontos": "12,000",
+        "pontos": "12,500",
         "variacao": "-"
       }
     ]
   },
-  "ao_vivo": null,
+  "ao_vivo": {
+    "id": "115089",
+    "genero": "F",
+    "rodada": "Rodada 2",
+    "rodada_wsl": "Round 2",
+    "rodada_num": 2,
+    "numero": 3,
+    "status": "ao_vivo",
+    "surfistas": [
+      {
+        "nome": "Caitlin Simmers",
+        "pais": "USA",
+        "nota": "11.84",
+        "colete": "red",
+        "avancou": false
+      },
+      {
+        "nome": "Yolanda Hopkins",
+        "pais": "POR",
+        "nota": "1.17",
+        "colete": "green",
+        "avancou": false
+      }
+    ],
+    "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-2-of-the-lexus-pipe-masters?jointEventId=446",
+    "definida": true,
+    "data": "2026-12-15",
+    "dia_rotulo": "15/12",
+    "horario": "19:14",
+    "quando": "agora",
+    "estado": "com_horario"
+  },
   "proxima": {
-    "id": "115079",
+    "id": "115081",
     "genero": "F",
     "rodada": "Rodada 1",
     "rodada_wsl": "Round 1",
     "rodada_num": 1,
-    "numero": 1,
+    "numero": 3,
     "status": "aguardando",
     "surfistas": [
       {
-        "nome": "Alyssa Spencer",
-        "pais": "USA",
+        "nome": "Yolanda Hopkins",
+        "pais": "POR",
         "nota": null,
-        "colete": "blue",
+        "colete": "red",
         "avancou": false
       },
       {
-        "nome": "Stephanie Gilmore",
-        "pais": "AUS",
+        "nome": "Vahine Fierro",
+        "pais": "FRA",
         "nota": null,
-        "colete": "white",
+        "colete": "green",
         "avancou": false
       }
     ],
@@ -622,8 +653,8 @@
     "definida": true,
     "data": "2026-12-15",
     "dia_rotulo": "15/12",
-    "horario": "14:30",
-    "quando": "14:30",
+    "horario": "19:53",
+    "quando": "19:53",
     "estado": "com_horario"
   },
   "baterias": [
@@ -634,30 +665,30 @@
       "rodada_wsl": "Round 1",
       "rodada_num": 1,
       "numero": 1,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Alyssa Spencer",
           "pais": "USA",
-          "nota": null,
+          "nota": "3.57",
           "colete": "blue",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "Stephanie Gilmore",
           "pais": "AUS",
-          "nota": null,
+          "nota": "1.73",
           "colete": "white",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564246/lexus-pipe-masters-womens-round-1-heat-1-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-15",
       "dia_rotulo": "15/12",
-      "horario": "14:30",
-      "quando": "14:30",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114896",
@@ -698,30 +729,30 @@
       "rodada_wsl": "Round 1",
       "rodada_num": 1,
       "numero": 2,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Anat Lelior",
           "pais": "ISR",
-          "nota": null,
+          "nota": "3.27",
           "colete": "red",
           "avancou": false
         },
         {
           "nome": "Brisa Hennessy",
           "pais": "CRC",
-          "nota": null,
+          "nota": "8.26",
           "colete": "green",
-          "avancou": false
+          "avancou": true
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564249/lexus-pipe-masters-womens-round-1-heat-2-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-15",
       "dia_rotulo": "15/12",
-      "horario": "15:09",
-      "quando": "15:09",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114897",
@@ -783,8 +814,8 @@
       "definida": true,
       "data": "2026-12-15",
       "dia_rotulo": "15/12",
-      "horario": "15:48",
-      "quando": "15:48",
+      "horario": "19:53",
+      "quando": "19:53",
       "estado": "com_horario"
     },
     {
@@ -826,30 +857,30 @@
       "rodada_wsl": "Round 1",
       "rodada_num": 1,
       "numero": 4,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Tyler Wright",
           "pais": "AUS",
-          "nota": null,
+          "nota": "6.83",
           "colete": "blue",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "Sally Fitzgibbons",
           "pais": "AUS",
-          "nota": null,
+          "nota": "3.44",
           "colete": "white",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564254/lexus-pipe-masters-womens-round-1-heat-4-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-15",
       "dia_rotulo": "15/12",
-      "horario": "16:27",
-      "quando": "16:27",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114899",
@@ -890,30 +921,30 @@
       "rodada_wsl": "Round 1",
       "rodada_num": 1,
       "numero": 5,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Caroline Marks",
           "pais": "USA",
-          "nota": null,
+          "nota": "5.33",
           "colete": "red",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "Bella Kenworthy",
           "pais": "USA",
-          "nota": null,
+          "nota": "2.97",
           "colete": "green",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564253/lexus-pipe-masters-womens-round-1-heat-5-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-15",
       "dia_rotulo": "15/12",
-      "horario": "17:06",
-      "quando": "17:06",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "115084",
@@ -922,30 +953,30 @@
       "rodada_wsl": "Round 1",
       "rodada_num": 1,
       "numero": 6,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Nadia Erostarbe",
           "pais": "ESP",
-          "nota": null,
+          "nota": "6.00",
           "colete": "blue",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "Francisca Veselko",
           "pais": "POR",
-          "nota": null,
+          "nota": "2.36",
           "colete": "white",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564256/lexus-pipe-masters-womens-round-1-heat-6-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-15",
       "dia_rotulo": "15/12",
-      "horario": "17:45",
-      "quando": "17:45",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "115085",
@@ -954,30 +985,30 @@
       "rodada_wsl": "Round 1",
       "rodada_num": 1,
       "numero": 7,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Bettylou Sakura Johnson",
           "pais": "HAW",
-          "nota": null,
+          "nota": "1.50",
           "colete": "red",
           "avancou": false
         },
         {
-          "nome": "Event seed #23",
+          "nome": "Eweleiula Wong",
           "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
+          "nota": "6.77",
+          "colete": "green",
+          "avancou": true
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564258/lexus-pipe-masters-womens-round-1-heat-7-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-15",
       "dia_rotulo": "15/12",
-      "horario": "18:24",
-      "quando": "18:24",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "115086",
@@ -986,30 +1017,30 @@
       "rodada_wsl": "Round 1",
       "rodada_num": 1,
       "numero": 8,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Isabella Nichols",
           "pais": "AUS",
-          "nota": null,
+          "nota": "6.60",
           "colete": "blue",
-          "avancou": false
+          "avancou": true
         },
         {
-          "nome": "Event seed #24",
+          "nome": "Moana Jones Wong",
           "pais": null,
-          "nota": null,
-          "colete": "blue",
+          "nota": "4.53",
+          "colete": "white",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564261/lexus-pipe-masters-womens-round-1-heat-8-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-15",
       "dia_rotulo": "15/12",
-      "horario": "19:03",
-      "quando": "19:03",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "115087",
@@ -1018,30 +1049,30 @@
       "rodada_wsl": "Round 2",
       "rodada_num": 2,
       "numero": 1,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Carissa Moore",
           "pais": "HAW",
-          "nota": null,
+          "nota": "3.94",
           "colete": "red",
-          "avancou": false
+          "avancou": true
         },
         {
-          "nome": "vencedor da R1H2",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
+          "nome": "Brisa Hennessy",
+          "pais": "CRC",
+          "nota": "3.36",
+          "colete": "green",
           "avancou": false
         }
       ],
-      "replay": null,
-      "definida": false,
+      "replay": "https://www.worldsurfleague.com/posts/564260/lexus-pipe-masters-womens-round-2-heat-1?jointEventId=446",
+      "definida": true,
       "data": "2026-12-15",
       "dia_rotulo": "15/12",
-      "horario": "19:42",
-      "quando": "19:42",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114900",
@@ -1082,30 +1113,30 @@
       "rodada_wsl": "Round 2",
       "rodada_num": 2,
       "numero": 2,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Erin Brooks",
           "pais": "CAN",
-          "nota": null,
+          "nota": "1.76",
           "colete": "blue",
           "avancou": false
         },
         {
-          "nome": "vencedor da R1H5",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
+          "nome": "Caroline Marks",
+          "pais": "USA",
+          "nota": "4.90",
+          "colete": "white",
+          "avancou": true
         }
       ],
       "replay": null,
-      "definida": false,
+      "definida": true,
       "data": "2026-12-15",
       "dia_rotulo": "15/12",
-      "horario": "21:00",
-      "quando": "21:00",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114901",
@@ -1133,11 +1164,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-15",
-      "dia_rotulo": "15/12",
-      "horario": "20:21",
-      "quando": "20:21",
-      "estado": "com_horario"
+      "data": "2026-12-16",
+      "dia_rotulo": "16/12",
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
     },
     {
       "id": "115089",
@@ -1146,29 +1177,29 @@
       "rodada_wsl": "Round 2",
       "rodada_num": 2,
       "numero": 3,
-      "status": "aguardando",
+      "status": "ao_vivo",
       "surfistas": [
         {
           "nome": "Caitlin Simmers",
           "pais": "USA",
-          "nota": null,
+          "nota": "11.84",
           "colete": "red",
           "avancou": false
         },
         {
           "nome": "Yolanda Hopkins",
           "pais": "POR",
-          "nota": null,
+          "nota": "1.17",
           "colete": "green",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-2-of-the-lexus-pipe-masters?jointEventId=446",
       "definida": true,
       "data": "2026-12-15",
       "dia_rotulo": "15/12",
-      "horario": "22:18",
-      "quando": "22:18",
+      "horario": "19:14",
+      "quando": "agora",
       "estado": "com_horario"
     },
     {
@@ -1197,11 +1228,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-15",
-      "dia_rotulo": "15/12",
-      "horario": "21:39",
-      "quando": "21:39",
-      "estado": "com_horario"
+      "data": "2026-12-16",
+      "dia_rotulo": "16/12",
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
     },
     {
       "id": "115090",
@@ -1215,25 +1246,25 @@
         {
           "nome": "Luana Silva",
           "pais": "BRA",
-          "nota": null,
+          "nota": "0.37",
           "colete": "blue",
           "avancou": false
         },
         {
-          "nome": "vencedor da R1H7",
+          "nome": "Eweleiula Wong",
           "pais": null,
-          "nota": null,
-          "colete": "blue",
+          "nota": "2.04",
+          "colete": "white",
           "avancou": false
         }
       ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-2-of-the-lexus-pipe-masters?jointEventId=446",
+      "definida": true,
+      "data": "2026-12-15",
+      "dia_rotulo": "15/12",
+      "horario": "20:32",
+      "quando": "20:32",
+      "estado": "com_horario"
     },
     {
       "id": "114903",
@@ -1261,11 +1292,11 @@
       ],
       "replay": null,
       "definida": true,
-      "data": "2026-12-15",
-      "dia_rotulo": "15/12",
-      "horario": "22:57",
-      "quando": "22:57",
-      "estado": "com_horario"
+      "data": "2026-12-16",
+      "dia_rotulo": "16/12",
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
     },
     {
       "id": "115091",
@@ -1284,20 +1315,20 @@
           "avancou": false
         },
         {
-          "nome": "vencedor da R1H1",
-          "pais": null,
+          "nome": "Alyssa Spencer",
+          "pais": "USA",
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
       "replay": null,
-      "definida": false,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "definida": true,
+      "data": "2026-12-15",
+      "dia_rotulo": "15/12",
+      "horario": "21:11",
+      "quando": "21:11",
+      "estado": "com_horario"
     },
     {
       "id": "114904",
@@ -1348,20 +1379,20 @@
           "avancou": false
         },
         {
-          "nome": "vencedor da R1H8",
-          "pais": null,
+          "nome": "Isabella Nichols",
+          "pais": "AUS",
           "nota": null,
-          "colete": "blue",
+          "colete": "white",
           "avancou": false
         }
       ],
       "replay": null,
-      "definida": false,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "definida": true,
+      "data": "2026-12-15",
+      "dia_rotulo": "15/12",
+      "horario": "21:50",
+      "quando": "21:50",
+      "estado": "com_horario"
     },
     {
       "id": "114905",
@@ -1412,20 +1443,20 @@
           "avancou": false
         },
         {
-          "nome": "vencedor da R1H4",
-          "pais": null,
+          "nome": "Tyler Wright",
+          "pais": "AUS",
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
       "replay": null,
-      "definida": false,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "definida": true,
+      "data": "2026-12-15",
+      "dia_rotulo": "15/12",
+      "horario": "22:29",
+      "quando": "22:29",
+      "estado": "com_horario"
     },
     {
       "id": "114906",
@@ -1476,20 +1507,20 @@
           "avancou": false
         },
         {
-          "nome": "vencedor da R1H6",
-          "pais": null,
+          "nome": "Nadia Erostarbe",
+          "pais": "ESP",
           "nota": null,
-          "colete": "blue",
+          "colete": "white",
           "avancou": false
         }
       ],
       "replay": null,
-      "definida": false,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "definida": true,
+      "data": "2026-12-15",
+      "dia_rotulo": "15/12",
+      "horario": "23:08",
+      "quando": "23:08",
+      "estado": "com_horario"
     },
     {
       "id": "114907",
@@ -1512,6 +1543,38 @@
           "pais": "MAR",
           "nota": null,
           "colete": "white",
+          "avancou": false
+        }
+      ],
+      "replay": null,
+      "definida": true,
+      "data": "2026-12-16",
+      "dia_rotulo": "16/12",
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
+    },
+    {
+      "id": "115095",
+      "genero": "F",
+      "rodada": "Quartas de final",
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 3,
+      "numero": 1,
+      "status": "aguardando",
+      "surfistas": [
+        {
+          "nome": "Carissa Moore",
+          "pais": "HAW",
+          "nota": null,
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Caroline Marks",
+          "pais": "USA",
+          "nota": null,
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -1741,8 +1804,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
+      "data": "2026-12-16",
+      "dia_rotulo": "16/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2036,38 +2099,6 @@
       "estado": "aguardando_call"
     },
     {
-      "id": "115095",
-      "genero": "F",
-      "rodada": "Quartas de final",
-      "rodada_wsl": null,
-      "rodada_num": null,
-      "numero": 1,
-      "status": "aguardando",
-      "surfistas": [
-        {
-          "nome": "vencedor da R2H1",
-          "pais": null,
-          "nota": null,
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "vencedor da R2H2",
-          "pais": null,
-          "nota": null,
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
-    },
-    {
       "id": "114924",
       "genero": "M",
       "rodada": "Quartas de final",
@@ -2119,7 +2150,7 @@
           "nome": "vencedor da R2H4",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -2183,14 +2214,14 @@
           "nome": "vencedor da R2H6",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-18",
-      "dia_rotulo": "18/12",
+      "data": "2026-12-17",
+      "dia_rotulo": "17/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
@@ -2247,14 +2278,14 @@
           "nome": "vencedor da R2H8",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-18",
-      "dia_rotulo": "18/12",
+      "data": "2026-12-17",
+      "dia_rotulo": "17/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
