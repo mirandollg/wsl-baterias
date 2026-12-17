@@ -1,21 +1,21 @@
 {
-  "atualizado_em": "17/12/2026 11:28",
+  "atualizado_em": "17/12/2026 16:14",
   "evento": {
     "nome": "Lexus Pipe Masters",
     "id": "446",
     "inicio": "2026-12-08",
     "fim": "2026-12-20"
   },
-  "call": "17/12 às 14:30",
+  "call": null,
   "transmissao": {
     "youtube": "https://www.youtube.com/@wsl/live",
     "site": "https://www.worldsurfleague.com/watch",
     "tv": "sportv4"
   },
-  "status_wsl": "Standby",
-  "status_msg": "Off for the Day, Next Call •Dec 17•7:30 AM HST",
-  "situacao": "call",
-  "call_data": "2026-12-17",
+  "status_wsl": "Live",
+  "status_msg": "Heat in the Water • Men's Round 2 • Heat 4 & 5",
+  "situacao": "ao_vivo",
+  "call_data": null,
   "passo_estimado_min": 39,
   "dias": [
     {
@@ -24,7 +24,7 @@
       "mes": "12",
       "semana": "Qui",
       "estado": "call",
-      "qtd": 14,
+      "qtd": 13,
       "evento": "Lexus Pipe Masters",
       "hoje": true
     },
@@ -44,7 +44,7 @@
       "mes": "12",
       "semana": "Sab",
       "estado": "previsto",
-      "qtd": 2,
+      "qtd": 3,
       "evento": "Lexus Pipe Masters",
       "hoje": false
     },
@@ -299,7 +299,7 @@
         "posicao": 17,
         "nome": "Marco Mignot",
         "pais": "FRA",
-        "pontos": "26,270",
+        "pontos": "28,010",
         "variacao": "-"
       },
       {
@@ -332,17 +332,17 @@
       },
       {
         "posicao": 22,
-        "nome": "Joao Chianca",
-        "pais": "BRA",
-        "pontos": "21,545",
-        "variacao": "1"
+        "nome": "Jake Marshall",
+        "pais": "USA",
+        "pontos": "21,945",
+        "variacao": "-"
       },
       {
         "posicao": 23,
-        "nome": "Jake Marshall",
-        "pais": "USA",
-        "pontos": "20,205",
-        "variacao": "1"
+        "nome": "Joao Chianca",
+        "pais": "BRA",
+        "pontos": "21,545",
+        "variacao": "2"
       },
       {
         "posicao": 24,
@@ -593,37 +593,68 @@
       }
     ]
   },
-  "ao_vivo": null,
-  "proxima": {
-    "id": "114901",
+  "ao_vivo": {
+    "id": "114903",
     "genero": "M",
     "rodada": "Rodada 2",
     "rodada_wsl": "Round 2",
     "rodada_num": 2,
-    "numero": 2,
-    "status": "aguardando",
+    "numero": 4,
+    "status": "ao_vivo",
     "surfistas": [
       {
-        "nome": "Jake Marshall",
-        "pais": "USA",
-        "nota": null,
+        "nome": "Morgan Cibilic",
+        "pais": "AUS",
+        "nota": "2.47",
         "colete": "blue",
         "avancou": false
       },
       {
-        "nome": "Alejo Muniz",
-        "pais": "BRA",
-        "nota": null,
+        "nome": "Oscar Berry",
+        "pais": "AUS",
+        "nota": "9.60",
         "colete": "white",
         "avancou": false
       }
     ],
-    "replay": null,
+    "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
     "definida": true,
     "data": "2026-12-17",
     "dia_rotulo": "17/12",
-    "horario": "14:30",
-    "quando": "14:30",
+    "horario": "16:14",
+    "quando": "agora",
+    "estado": "com_horario"
+  },
+  "proxima": {
+    "id": "114904",
+    "genero": "M",
+    "rodada": "Rodada 2",
+    "rodada_wsl": "Round 2",
+    "rodada_num": 2,
+    "numero": 5,
+    "status": "aguardando",
+    "surfistas": [
+      {
+        "nome": "Crosby Colapinto",
+        "pais": "USA",
+        "nota": "0.93",
+        "colete": "red",
+        "avancou": false
+      },
+      {
+        "nome": "Mateus Herdy",
+        "pais": "BRA",
+        "nota": "4.97",
+        "colete": "green",
+        "avancou": false
+      }
+    ],
+    "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
+    "definida": true,
+    "data": "2026-12-17",
+    "dia_rotulo": "17/12",
+    "horario": "16:53",
+    "quando": "16:53",
     "estado": "com_horario"
   },
   "baterias": [
@@ -1114,30 +1145,30 @@
       "rodada_wsl": "Round 2",
       "rodada_num": 2,
       "numero": 2,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Jake Marshall",
           "pais": "USA",
-          "nota": null,
+          "nota": "6.00",
           "colete": "blue",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "Alejo Muniz",
           "pais": "BRA",
-          "nota": null,
+          "nota": "1.73",
           "colete": "white",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564381/lexus-pipe-masters-mens-round-2-heat-2?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "14:30",
-      "quando": "14:30",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "115089",
@@ -1178,19 +1209,19 @@
       "rodada_wsl": "Round 2",
       "rodada_num": 2,
       "numero": 3,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Marco Mignot",
           "pais": "FRA",
-          "nota": null,
+          "nota": "14.87",
           "colete": "red",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "John John Florence",
           "pais": null,
-          "nota": null,
+          "nota": "12.93",
           "colete": "green",
           "avancou": false
         }
@@ -1199,9 +1230,9 @@
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "15:09",
-      "quando": "15:09",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "115090",
@@ -1242,29 +1273,29 @@
       "rodada_wsl": "Round 2",
       "rodada_num": 2,
       "numero": 4,
-      "status": "aguardando",
+      "status": "ao_vivo",
       "surfistas": [
         {
           "nome": "Morgan Cibilic",
           "pais": "AUS",
-          "nota": null,
+          "nota": "2.47",
           "colete": "blue",
           "avancou": false
         },
         {
           "nome": "Oscar Berry",
           "pais": "AUS",
-          "nota": null,
+          "nota": "9.60",
           "colete": "white",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "15:48",
-      "quando": "15:48",
+      "horario": "16:14",
+      "quando": "agora",
       "estado": "com_horario"
     },
     {
@@ -1311,24 +1342,24 @@
         {
           "nome": "Crosby Colapinto",
           "pais": "USA",
-          "nota": null,
+          "nota": "0.93",
           "colete": "red",
           "avancou": false
         },
         {
           "nome": "Mateus Herdy",
           "pais": "BRA",
-          "nota": null,
+          "nota": "4.97",
           "colete": "green",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "16:27",
-      "quando": "16:27",
+      "horario": "16:53",
+      "quando": "16:53",
       "estado": "com_horario"
     },
     {
@@ -1391,8 +1422,8 @@
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "17:06",
-      "quando": "17:06",
+      "horario": "17:32",
+      "quando": "17:32",
       "estado": "com_horario"
     },
     {
@@ -1455,8 +1486,8 @@
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "17:45",
-      "quando": "17:45",
+      "horario": "18:11",
+      "quando": "18:11",
       "estado": "com_horario"
     },
     {
@@ -1519,8 +1550,8 @@
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "18:24",
-      "quando": "18:24",
+      "horario": "18:50",
+      "quando": "18:50",
       "estado": "com_horario"
     },
     {
@@ -1583,8 +1614,8 @@
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "19:03",
-      "quando": "19:03",
+      "horario": "19:29",
+      "quando": "19:29",
       "estado": "com_horario"
     },
     {
@@ -1636,19 +1667,19 @@
           "avancou": false
         },
         {
-          "nome": "vencedor da R2H2",
-          "pais": null,
+          "nome": "Jake Marshall",
+          "pais": "USA",
           "nota": null,
           "colete": "white",
           "avancou": false
         }
       ],
       "replay": null,
-      "definida": false,
+      "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "19:42",
-      "quando": "19:42",
+      "horario": "20:08",
+      "quando": "20:08",
       "estado": "com_horario"
     },
     {
@@ -1700,19 +1731,19 @@
           "avancou": false
         },
         {
-          "nome": "vencedor da R2H3",
-          "pais": null,
+          "nome": "Marco Mignot",
+          "pais": "FRA",
           "nota": null,
-          "colete": "white",
+          "colete": "green",
           "avancou": false
         }
       ],
       "replay": null,
-      "definida": false,
+      "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "20:21",
-      "quando": "20:21",
+      "horario": "20:47",
+      "quando": "20:47",
       "estado": "com_horario"
     },
     {
@@ -1767,7 +1798,7 @@
           "nome": "vencedor da R2H4",
           "pais": null,
           "nota": null,
-          "colete": "white",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -1775,8 +1806,8 @@
       "definida": false,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "21:00",
-      "quando": "21:00",
+      "horario": "21:26",
+      "quando": "21:26",
       "estado": "com_horario"
     },
     {
@@ -1799,7 +1830,7 @@
           "nome": "vencedor da R2H5",
           "pais": null,
           "nota": null,
-          "colete": "white",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -1807,8 +1838,8 @@
       "definida": false,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "21:39",
-      "quando": "21:39",
+      "horario": "22:05",
+      "quando": "22:05",
       "estado": "com_horario"
     },
     {
@@ -1831,7 +1862,7 @@
           "nome": "vencedor da R2H6",
           "pais": null,
           "nota": null,
-          "colete": "white",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -1839,8 +1870,8 @@
       "definida": false,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "22:18",
-      "quando": "22:18",
+      "horario": "22:44",
+      "quando": "22:44",
       "estado": "com_horario"
     },
     {
@@ -1863,17 +1894,17 @@
           "nome": "vencedor da R2H7",
           "pais": null,
           "nota": null,
-          "colete": "white",
+          "colete": "green",
           "avancou": false
         }
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": "22:57",
-      "quando": "22:57",
-      "estado": "com_horario"
+      "data": "2026-12-18",
+      "dia_rotulo": "18/12",
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
     },
     {
       "id": "114915",
@@ -1895,7 +1926,7 @@
           "nome": "vencedor da R2H8",
           "pais": null,
           "nota": null,
-          "colete": "white",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -1959,7 +1990,7 @@
           "nome": "vencedor da R3H2",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -2023,7 +2054,7 @@
           "nome": "vencedor da R3H4",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -2055,7 +2086,7 @@
           "nome": "vencedor da R3H1",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -2087,7 +2118,7 @@
           "nome": "vencedor da R3H6",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -2119,7 +2150,7 @@
           "nome": "vencedor da R3H3",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -2151,7 +2182,7 @@
           "nome": "vencedor da R3H5",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -2183,7 +2214,7 @@
           "nome": "vencedor da R3H7",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -2215,7 +2246,7 @@
           "nome": "vencedor da R3H8",
           "pais": null,
           "nota": null,
-          "colete": "blue",
+          "colete": "green",
           "avancou": false
         }
       ],
@@ -2413,8 +2444,8 @@
       ],
       "replay": null,
       "definida": false,
-      "data": "2026-12-18",
-      "dia_rotulo": "18/12",
+      "data": "2026-12-19",
+      "dia_rotulo": "19/12",
       "horario": null,
       "quando": "aguardando call",
       "estado": "aguardando_call"
