@@ -1,42 +1,32 @@
 {
-  "atualizado_em": "17/12/2026 22:57",
+  "atualizado_em": "18/12/2026 04:57",
   "evento": {
     "nome": "Lexus Pipe Masters",
     "id": "446",
     "inicio": "2026-12-08",
     "fim": "2026-12-20"
   },
-  "call": null,
+  "call": "18/12 às 14:30",
   "transmissao": {
     "youtube": "https://www.youtube.com/@wsl/live",
     "site": "https://www.worldsurfleague.com/watch",
     "tv": "sportv4"
   },
-  "status_wsl": "Live",
-  "status_msg": "Heat in the Water • Men's Round 4 • Heat 7 & 8",
-  "situacao": "ao_vivo",
-  "call_data": null,
+  "status_wsl": "Standby",
+  "status_msg": "Next Call •Dec 18•7:30 AM HST",
+  "situacao": "call",
+  "call_data": "2026-12-18",
   "passo_estimado_min": 39,
   "dias": [
-    {
-      "data": "2026-12-17",
-      "dia": "17",
-      "mes": "12",
-      "semana": "Qui",
-      "estado": "call",
-      "qtd": 22,
-      "evento": "Lexus Pipe Masters",
-      "hoje": true
-    },
     {
       "data": "2026-12-18",
       "dia": "18",
       "mes": "12",
       "semana": "Sex",
-      "estado": "previsto",
-      "qtd": 9,
+      "estado": "call",
+      "qtd": 10,
       "evento": "Lexus Pipe Masters",
-      "hoje": false
+      "hoje": true
     },
     {
       "data": "2026-12-19",
@@ -167,6 +157,16 @@
       "qtd": 0,
       "evento": null,
       "hoje": false
+    },
+    {
+      "data": "2027-01-01",
+      "dia": "01",
+      "mes": "01",
+      "semana": "Sex",
+      "estado": "vazio",
+      "qtd": 0,
+      "evento": null,
+      "hoje": false
     }
   ],
   "proximas_etapas": [
@@ -208,29 +208,29 @@
         "posicao": 4,
         "nome": "Griffin Colapinto",
         "pais": "USA",
-        "pontos": "50,175",
+        "pontos": "52,310",
         "variacao": "-"
       },
       {
         "posicao": 5,
-        "nome": "Leonardo Fioravanti",
-        "pais": "ITA",
-        "pontos": "49,630",
-        "variacao": "1"
+        "nome": "Miguel Pupo",
+        "pais": "BRA",
+        "pontos": "49,885",
+        "variacao": "-"
       },
       {
         "posicao": 6,
-        "nome": "Ethan Ewing",
-        "pais": "AUS",
-        "pontos": "47,840",
-        "variacao": "1"
+        "nome": "Leonardo Fioravanti",
+        "pais": "ITA",
+        "pontos": "49,630",
+        "variacao": "-"
       },
       {
         "posicao": 7,
-        "nome": "Miguel Pupo",
-        "pais": "BRA",
-        "pontos": "47,750",
-        "variacao": "2"
+        "nome": "Ethan Ewing",
+        "pais": "AUS",
+        "pontos": "47,840",
+        "variacao": "-"
       },
       {
         "posicao": 8,
@@ -593,69 +593,38 @@
       }
     ]
   },
-  "ao_vivo": {
-    "id": "114922",
-    "genero": "M",
-    "rodada": "Rodada 4",
-    "rodada_wsl": "Round 4",
-    "rodada_num": 4,
-    "numero": 7,
-    "status": "ao_vivo",
+  "ao_vivo": null,
+  "proxima": {
+    "id": "115101",
+    "genero": "F",
+    "rodada": "Final",
+    "rodada_wsl": "Final",
+    "rodada_num": 5,
+    "numero": 1,
+    "status": "aguardando",
     "surfistas": [
       {
-        "nome": "Griffin Colapinto",
-        "pais": "USA",
-        "nota": "12.66",
+        "nome": "Carissa Moore",
+        "pais": "HAW",
+        "nota": null,
         "colete": "red",
         "avancou": false
       },
       {
-        "nome": "Liam O'Brien",
+        "nome": "Molly Picklum",
         "pais": "AUS",
-        "nota": "14.94",
-        "colete": "green",
+        "nota": null,
+        "colete": "yellow",
         "avancou": false
       }
     ],
-    "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
-    "definida": true,
-    "data": "2026-12-17",
-    "dia_rotulo": "17/12",
-    "horario": "22:57",
-    "quando": "agora",
-    "estado": "com_horario"
-  },
-  "proxima": {
-    "id": "114923",
-    "genero": "M",
-    "rodada": "Rodada 4",
-    "rodada_wsl": "Round 4",
-    "rodada_num": 4,
-    "numero": 8,
-    "status": "aguardando",
-    "surfistas": [
-      {
-        "nome": "Miguel Pupo",
-        "pais": "BRA",
-        "nota": "3.00",
-        "colete": "blue",
-        "avancou": false
-      },
-      {
-        "nome": "Joao Chianca",
-        "pais": "BRA",
-        "nota": "7.43",
-        "colete": "white",
-        "avancou": false
-      }
-    ],
-    "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
+    "replay": null,
     "definida": true,
     "data": "2026-12-18",
     "dia_rotulo": "18/12",
-    "horario": null,
-    "quando": "aguardando call",
-    "estado": "aguardando_call"
+    "horario": "15:09",
+    "quando": "15:09",
+    "estado": "com_horario"
   },
   "baterias": [
     {
@@ -2154,7 +2123,7 @@
           "avancou": true
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564447/lexus-pipe-masters-mens-round-4-heat-5?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/564458/lexus-pipe-masters-mens-round-4-heat-5-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
@@ -2186,7 +2155,7 @@
           "avancou": true
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564452/lexus-pipe-masters-mens-round-4-heat-6?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/564468/lexus-pipe-masters-mens-round-4-heat-6-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
@@ -2201,14 +2170,14 @@
       "rodada_wsl": "Round 4",
       "rodada_num": 4,
       "numero": 7,
-      "status": "ao_vivo",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Griffin Colapinto",
           "pais": "USA",
-          "nota": "12.66",
+          "nota": "15.50",
           "colete": "red",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "Liam O'Brien",
@@ -2218,13 +2187,13 @@
           "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/564476/lexus-pipe-masters-mens-round-4-heat-7-full-heat-replay?jointEventId=446",
       "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": "22:57",
-      "quando": "agora",
-      "estado": "com_horario"
+      "data": "2026-12-18",
+      "dia_rotulo": "18/12",
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114923",
@@ -2233,30 +2202,30 @@
       "rodada_wsl": "Round 4",
       "rodada_num": 4,
       "numero": 8,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Miguel Pupo",
           "pais": "BRA",
-          "nota": "3.00",
+          "nota": "14.26",
           "colete": "blue",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "Joao Chianca",
           "pais": "BRA",
-          "nota": "7.43",
+          "nota": "11.00",
           "colete": "white",
           "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/564477/lexus-pipe-masters-mens-round-4-heat-8-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
       "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "115101",
@@ -2286,9 +2255,9 @@
       "definida": true,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "horario": "15:09",
+      "quando": "15:09",
+      "estado": "com_horario"
     },
     {
       "id": "114924",
@@ -2318,9 +2287,9 @@
       "definida": true,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "horario": "14:30",
+      "quando": "14:30",
+      "estado": "com_horario"
     },
     {
       "id": "114925",
@@ -2350,9 +2319,9 @@
       "definida": true,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "horario": "15:48",
+      "quando": "15:48",
+      "estado": "com_horario"
     },
     {
       "id": "114926",
@@ -2382,41 +2351,41 @@
       "definida": true,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "horario": "16:27",
+      "quando": "16:27",
+      "estado": "com_horario"
     },
     {
       "id": "114927",
       "genero": "M",
       "rodada": "Quartas de final",
-      "rodada_wsl": null,
-      "rodada_num": null,
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 5,
       "numero": 4,
       "status": "aguardando",
       "surfistas": [
         {
-          "nome": "vencedor da R4H7",
-          "pais": null,
+          "nome": "Griffin Colapinto",
+          "pais": "USA",
           "nota": null,
           "colete": "red",
           "avancou": false
         },
         {
-          "nome": "vencedor da R4H8",
-          "pais": null,
+          "nome": "Miguel Pupo",
+          "pais": "BRA",
           "nota": null,
           "colete": "blue",
           "avancou": false
         }
       ],
       "replay": null,
-      "definida": false,
+      "definida": true,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "horario": "17:06",
+      "quando": "17:06",
+      "estado": "com_horario"
     },
     {
       "id": "114928",
@@ -2446,9 +2415,9 @@
       "definida": false,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "horario": "17:45",
+      "quando": "17:45",
+      "estado": "com_horario"
     },
     {
       "id": "114929",
@@ -2478,9 +2447,9 @@
       "definida": false,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "horario": "18:24",
+      "quando": "18:24",
+      "estado": "com_horario"
     },
     {
       "id": "114930",
@@ -2510,9 +2479,9 @@
       "definida": false,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "horario": "19:03",
+      "quando": "19:03",
+      "estado": "com_horario"
     }
   ]
 }
