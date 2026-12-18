@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "17/12/2026 19:53",
+  "atualizado_em": "17/12/2026 22:57",
   "evento": {
     "nome": "Lexus Pipe Masters",
     "id": "446",
@@ -13,7 +13,7 @@
     "tv": "sportv4"
   },
   "status_wsl": "Live",
-  "status_msg": "Heat in the Water • Men's Round 3 • Heat 6 & 7",
+  "status_msg": "Heat in the Water • Men's Round 4 • Heat 7 & 8",
   "situacao": "ao_vivo",
   "call_data": null,
   "passo_estimado_min": 39,
@@ -24,7 +24,7 @@
       "mes": "12",
       "semana": "Qui",
       "estado": "call",
-      "qtd": 18,
+      "qtd": 22,
       "evento": "Lexus Pipe Masters",
       "hoje": true
     },
@@ -34,7 +34,7 @@
       "mes": "12",
       "semana": "Sex",
       "estado": "previsto",
-      "qtd": 13,
+      "qtd": 9,
       "evento": "Lexus Pipe Masters",
       "hoje": false
     },
@@ -187,7 +187,7 @@
         "posicao": 1,
         "nome": "Gabriel Medina",
         "pais": "BRA",
-        "pontos": "57,190",
+        "pontos": "59,325",
         "variacao": "1"
       },
       {
@@ -201,7 +201,7 @@
         "posicao": 3,
         "nome": "Italo Ferreira",
         "pais": "BRA",
-        "pontos": "50,995",
+        "pontos": "53,130",
         "variacao": "-"
       },
       {
@@ -213,24 +213,24 @@
       },
       {
         "posicao": 5,
-        "nome": "Miguel Pupo",
-        "pais": "BRA",
-        "pontos": "47,750",
-        "variacao": "-"
+        "nome": "Leonardo Fioravanti",
+        "pais": "ITA",
+        "pontos": "49,630",
+        "variacao": "1"
       },
       {
         "posicao": 6,
-        "nome": "Leonardo Fioravanti",
-        "pais": "ITA",
-        "pontos": "47,495",
-        "variacao": "-"
+        "nome": "Ethan Ewing",
+        "pais": "AUS",
+        "pontos": "47,840",
+        "variacao": "1"
       },
       {
         "posicao": 7,
-        "nome": "Ethan Ewing",
-        "pais": "AUS",
-        "pontos": "45,705",
-        "variacao": "-"
+        "nome": "Miguel Pupo",
+        "pais": "BRA",
+        "pontos": "47,750",
+        "variacao": "2"
       },
       {
         "posicao": 8,
@@ -243,7 +243,7 @@
         "posicao": 9,
         "nome": "Jack Robinson",
         "pais": "AUS",
-        "pontos": "37,445",
+        "pontos": "39,580",
         "variacao": "-"
       },
       {
@@ -262,37 +262,37 @@
       },
       {
         "posicao": 12,
-        "nome": "Samuel Pupo",
-        "pais": "BRA",
-        "pontos": "32,200",
-        "variacao": "-"
+        "nome": "Liam O'Brien",
+        "pais": "AUS",
+        "pontos": "33,485",
+        "variacao": "1"
       },
       {
         "posicao": 13,
-        "nome": "Liam O'Brien",
-        "pais": "AUS",
-        "pontos": "31,745",
-        "variacao": "-"
+        "nome": "Samuel Pupo",
+        "pais": "BRA",
+        "pontos": "32,200",
+        "variacao": "1"
       },
       {
         "posicao": 14,
-        "nome": "Connor O'Leary",
-        "pais": "JPN",
-        "pontos": "31,165",
-        "variacao": "1"
+        "nome": "Marco Mignot",
+        "pais": "FRA",
+        "pontos": "31,885",
+        "variacao": "3"
       },
       {
         "posicao": 15,
         "nome": "Seth Moniz",
         "pais": "HAW",
-        "pontos": "30,050",
+        "pontos": "31,790",
         "variacao": "1"
       },
       {
         "posicao": 16,
-        "nome": "Marco Mignot",
-        "pais": "FRA",
-        "pontos": "29,750",
+        "nome": "Connor O'Leary",
+        "pais": "JPN",
+        "pontos": "31,165",
         "variacao": "1"
       },
       {
@@ -325,17 +325,17 @@
       },
       {
         "posicao": 21,
-        "nome": "Jake Marshall",
-        "pais": "USA",
-        "pontos": "23,685",
-        "variacao": "1"
+        "nome": "Joao Chianca",
+        "pais": "BRA",
+        "pontos": "25,025",
+        "variacao": "-"
       },
       {
         "posicao": 22,
-        "nome": "Joao Chianca",
-        "pais": "BRA",
-        "pontos": "23,285",
-        "variacao": "1"
+        "nome": "Jake Marshall",
+        "pais": "USA",
+        "pontos": "23,685",
+        "variacao": "-"
       },
       {
         "posicao": 23,
@@ -558,17 +558,17 @@
       },
       {
         "posicao": 19,
-        "nome": "Vahine Fierro",
-        "pais": "FRA",
-        "pontos": "18,745",
-        "variacao": "1"
-      },
-      {
-        "posicao": 20,
         "nome": "Tya Zebrowski",
         "pais": "FRA",
         "pontos": "17,800",
-        "variacao": "1"
+        "variacao": "-"
+      },
+      {
+        "posicao": 20,
+        "nome": "Vahine Fierro",
+        "pais": "FRA",
+        "pontos": "16,745",
+        "variacao": "-"
       },
       {
         "posicao": 21,
@@ -594,57 +594,25 @@
     ]
   },
   "ao_vivo": {
-    "id": "114913",
+    "id": "114922",
     "genero": "M",
-    "rodada": "Rodada 3",
-    "rodada_wsl": "Round 3",
-    "rodada_num": 3,
-    "numero": 6,
+    "rodada": "Rodada 4",
+    "rodada_wsl": "Round 4",
+    "rodada_num": 4,
+    "numero": 7,
     "status": "ao_vivo",
     "surfistas": [
       {
-        "nome": "Seth Moniz",
-        "pais": "HAW",
-        "nota": "12.00",
-        "colete": "blue",
-        "avancou": false
-      },
-      {
-        "nome": "Ian Gentil",
-        "pais": null,
-        "nota": "6.17",
-        "colete": "white",
-        "avancou": false
-      }
-    ],
-    "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
-    "definida": true,
-    "data": "2026-12-17",
-    "dia_rotulo": "17/12",
-    "horario": "19:53",
-    "quando": "agora",
-    "estado": "com_horario"
-  },
-  "proxima": {
-    "id": "114914",
-    "genero": "M",
-    "rodada": "Rodada 3",
-    "rodada_wsl": "Round 3",
-    "rodada_num": 3,
-    "numero": 7,
-    "status": "aguardando",
-    "surfistas": [
-      {
-        "nome": "Liam O'Brien",
-        "pais": "AUS",
-        "nota": "2.57",
+        "nome": "Griffin Colapinto",
+        "pais": "USA",
+        "nota": "12.66",
         "colete": "red",
         "avancou": false
       },
       {
-        "nome": "Luke Tema",
-        "pais": null,
-        "nota": "7.16",
+        "nome": "Liam O'Brien",
+        "pais": "AUS",
+        "nota": "14.94",
         "colete": "green",
         "avancou": false
       }
@@ -653,9 +621,41 @@
     "definida": true,
     "data": "2026-12-17",
     "dia_rotulo": "17/12",
-    "horario": "20:32",
-    "quando": "20:32",
+    "horario": "22:57",
+    "quando": "agora",
     "estado": "com_horario"
+  },
+  "proxima": {
+    "id": "114923",
+    "genero": "M",
+    "rodada": "Rodada 4",
+    "rodada_wsl": "Round 4",
+    "rodada_num": 4,
+    "numero": 8,
+    "status": "aguardando",
+    "surfistas": [
+      {
+        "nome": "Miguel Pupo",
+        "pais": "BRA",
+        "nota": "3.00",
+        "colete": "blue",
+        "avancou": false
+      },
+      {
+        "nome": "Joao Chianca",
+        "pais": "BRA",
+        "nota": "7.43",
+        "colete": "white",
+        "avancou": false
+      }
+    ],
+    "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
+    "definida": true,
+    "data": "2026-12-18",
+    "dia_rotulo": "18/12",
+    "horario": null,
+    "quando": "aguardando call",
+    "estado": "aguardando_call"
   },
   "baterias": [
     {
@@ -803,8 +803,8 @@
           "avancou": true
         },
         {
-          "nome": "Vahine Fierro",
-          "pais": "FRA",
+          "nome": "Event seed #19",
+          "pais": null,
           "nota": null,
           "colete": "green",
           "avancou": false
@@ -1802,7 +1802,7 @@
           "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564412/lexus-pipe-masters-mens-round-3-heat-4?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/564422/lexus-pipe-masters-mens-round-3-heat-4-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
@@ -1834,7 +1834,7 @@
           "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564419/lexus-pipe-masters-mens-round-3-heat-5?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/564423/lexus-pipe-masters-mens-round-3-heat-5-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
@@ -1849,14 +1849,14 @@
       "rodada_wsl": "Round 3",
       "rodada_num": 3,
       "numero": 6,
-      "status": "ao_vivo",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Seth Moniz",
           "pais": "HAW",
           "nota": "12.00",
           "colete": "blue",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "Ian Gentil",
@@ -1866,13 +1866,13 @@
           "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/564425/lexus-pipe-masters-mens-round-3-heat-6-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "19:53",
-      "quando": "agora",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114914",
@@ -1881,30 +1881,30 @@
       "rodada_wsl": "Round 3",
       "rodada_num": 3,
       "numero": 7,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Liam O'Brien",
           "pais": "AUS",
-          "nota": "2.57",
+          "nota": "14.66",
           "colete": "red",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "Luke Tema",
           "pais": null,
-          "nota": "7.16",
+          "nota": "12.50",
           "colete": "green",
           "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/564427/lexus-pipe-masters-mens-round-3-heat-7-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "20:32",
-      "quando": "20:32",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114915",
@@ -1913,30 +1913,30 @@
       "rodada_wsl": "Round 3",
       "rodada_num": 3,
       "numero": 8,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Samuel Pupo",
           "pais": "BRA",
-          "nota": null,
+          "nota": "10.10",
           "colete": "blue",
           "avancou": false
         },
         {
           "nome": "Joao Chianca",
           "pais": "BRA",
-          "nota": null,
+          "nota": "12.60",
           "colete": "white",
-          "avancou": false
+          "avancou": true
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564440/lexus-pipe-masters-mens-round-3-heat-8-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "21:11",
-      "quando": "21:11",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "115099",
@@ -1977,30 +1977,30 @@
       "rodada_wsl": "Round 4",
       "rodada_num": 4,
       "numero": 1,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Ethan Ewing",
           "pais": "AUS",
-          "nota": null,
+          "nota": "13.84",
           "colete": "red",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "Jake Marshall",
           "pais": "USA",
-          "nota": null,
+          "nota": "10.20",
           "colete": "green",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564437/lexus-pipe-masters-mens-round-4-heat-1-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "21:50",
-      "quando": "21:50",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "115100",
@@ -2041,30 +2041,30 @@
       "rodada_wsl": "Round 4",
       "rodada_num": 4,
       "numero": 2,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Gabriel Medina",
           "pais": "BRA",
-          "nota": null,
+          "nota": "14.27",
           "colete": "blue",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "Connor O'Leary",
           "pais": "JPN",
-          "nota": null,
+          "nota": "11.67",
           "colete": "white",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564442/lexus-pipe-masters-mens-round-4-heat-2-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "22:29",
-      "quando": "22:29",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114918",
@@ -2073,30 +2073,30 @@
       "rodada_wsl": "Round 4",
       "rodada_num": 4,
       "numero": 3,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Leonardo Fioravanti",
           "pais": "ITA",
-          "nota": null,
+          "nota": "15.07",
           "colete": "red",
-          "avancou": false
+          "avancou": true
         },
         {
           "nome": "Kauli Vaast",
           "pais": "FRA",
-          "nota": null,
+          "nota": "2.10",
           "colete": "green",
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564443/lexus-pipe-masters-mens-round-4-heat-3-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-17",
       "dia_rotulo": "17/12",
-      "horario": "23:08",
-      "quando": "23:08",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114919",
@@ -2105,30 +2105,30 @@
       "rodada_wsl": "Round 4",
       "rodada_num": 4,
       "numero": 4,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Italo Ferreira",
           "pais": "BRA",
-          "nota": null,
+          "nota": "15.16",
           "colete": "blue",
-          "avancou": false
+          "avancou": true
         },
         {
-          "nome": "vencedor da R3H6",
-          "pais": null,
-          "nota": null,
-          "colete": "green",
+          "nome": "Seth Moniz",
+          "pais": "HAW",
+          "nota": "10.43",
+          "colete": "white",
           "avancou": false
         }
       ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-18",
-      "dia_rotulo": "18/12",
+      "replay": "https://www.worldsurfleague.com/posts/564450/lexus-pipe-masters-mens-round-4-heat-4-full-heat-replay?jointEventId=446",
+      "definida": true,
+      "data": "2026-12-17",
+      "dia_rotulo": "17/12",
       "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114920",
@@ -2137,30 +2137,30 @@
       "rodada_wsl": "Round 4",
       "rodada_num": 4,
       "numero": 5,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Yago Dora",
           "pais": "BRA",
-          "nota": null,
+          "nota": "3.13",
           "colete": "yellow",
           "avancou": false
         },
         {
           "nome": "Marco Mignot",
           "pais": "FRA",
-          "nota": null,
+          "nota": "14.20",
           "colete": "green",
-          "avancou": false
+          "avancou": true
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564447/lexus-pipe-masters-mens-round-4-heat-5?jointEventId=446",
       "definida": true,
-      "data": "2026-12-18",
-      "dia_rotulo": "18/12",
+      "data": "2026-12-17",
+      "dia_rotulo": "17/12",
       "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114921",
@@ -2169,30 +2169,30 @@
       "rodada_wsl": "Round 4",
       "rodada_num": 4,
       "numero": 6,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Kanoa Igarashi",
           "pais": "JPN",
-          "nota": null,
+          "nota": "14.43",
           "colete": "blue",
           "avancou": false
         },
         {
           "nome": "Jack Robinson",
           "pais": "AUS",
-          "nota": null,
+          "nota": "15.33",
           "colete": "white",
-          "avancou": false
+          "avancou": true
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564452/lexus-pipe-masters-mens-round-4-heat-6?jointEventId=446",
       "definida": true,
-      "data": "2026-12-18",
-      "dia_rotulo": "18/12",
+      "data": "2026-12-17",
+      "dia_rotulo": "17/12",
       "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114922",
@@ -2201,30 +2201,30 @@
       "rodada_wsl": "Round 4",
       "rodada_num": 4,
       "numero": 7,
-      "status": "aguardando",
+      "status": "ao_vivo",
       "surfistas": [
         {
           "nome": "Griffin Colapinto",
           "pais": "USA",
-          "nota": null,
+          "nota": "12.66",
           "colete": "red",
           "avancou": false
         },
         {
-          "nome": "vencedor da R3H7",
-          "pais": null,
-          "nota": null,
+          "nome": "Liam O'Brien",
+          "pais": "AUS",
+          "nota": "14.94",
           "colete": "green",
           "avancou": false
         }
       ],
-      "replay": null,
-      "definida": false,
-      "data": "2026-12-18",
-      "dia_rotulo": "18/12",
-      "horario": null,
-      "quando": "aguardando call",
-      "estado": "aguardando_call"
+      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
+      "definida": true,
+      "data": "2026-12-17",
+      "dia_rotulo": "17/12",
+      "horario": "22:57",
+      "quando": "agora",
+      "estado": "com_horario"
     },
     {
       "id": "114923",
@@ -2238,20 +2238,20 @@
         {
           "nome": "Miguel Pupo",
           "pais": "BRA",
-          "nota": null,
+          "nota": "3.00",
           "colete": "blue",
           "avancou": false
         },
         {
-          "nome": "vencedor da R3H8",
-          "pais": null,
-          "nota": null,
-          "colete": "green",
+          "nome": "Joao Chianca",
+          "pais": "BRA",
+          "nota": "7.43",
+          "colete": "white",
           "avancou": false
         }
       ],
-      "replay": null,
-      "definida": false,
+      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-day-3-of-the-lexus-pipe-masters?jointEventId=446",
+      "definida": true,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
       "horario": null,
@@ -2294,28 +2294,28 @@
       "id": "114924",
       "genero": "M",
       "rodada": "Quartas de final",
-      "rodada_wsl": null,
-      "rodada_num": null,
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 5,
       "numero": 1,
       "status": "aguardando",
       "surfistas": [
         {
-          "nome": "vencedor da R4H1",
-          "pais": null,
+          "nome": "Ethan Ewing",
+          "pais": "AUS",
           "nota": null,
           "colete": "red",
           "avancou": false
         },
         {
-          "nome": "vencedor da R4H2",
-          "pais": null,
+          "nome": "Gabriel Medina",
+          "pais": "BRA",
           "nota": null,
           "colete": "blue",
           "avancou": false
         }
       ],
       "replay": null,
-      "definida": false,
+      "definida": true,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
       "horario": null,
@@ -2326,28 +2326,28 @@
       "id": "114925",
       "genero": "M",
       "rodada": "Quartas de final",
-      "rodada_wsl": null,
-      "rodada_num": null,
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 5,
       "numero": 2,
       "status": "aguardando",
       "surfistas": [
         {
-          "nome": "vencedor da R4H3",
-          "pais": null,
+          "nome": "Leonardo Fioravanti",
+          "pais": "ITA",
           "nota": null,
           "colete": "red",
           "avancou": false
         },
         {
-          "nome": "vencedor da R4H4",
-          "pais": null,
+          "nome": "Italo Ferreira",
+          "pais": "BRA",
           "nota": null,
           "colete": "blue",
           "avancou": false
         }
       ],
       "replay": null,
-      "definida": false,
+      "definida": true,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
       "horario": null,
@@ -2358,28 +2358,28 @@
       "id": "114926",
       "genero": "M",
       "rodada": "Quartas de final",
-      "rodada_wsl": null,
-      "rodada_num": null,
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 5,
       "numero": 3,
       "status": "aguardando",
       "surfistas": [
         {
-          "nome": "vencedor da R4H5",
-          "pais": null,
+          "nome": "Marco Mignot",
+          "pais": "FRA",
           "nota": null,
           "colete": "red",
           "avancou": false
         },
         {
-          "nome": "vencedor da R4H6",
-          "pais": null,
+          "nome": "Jack Robinson",
+          "pais": "AUS",
           "nota": null,
           "colete": "blue",
           "avancou": false
         }
       ],
       "replay": null,
-      "definida": false,
+      "definida": true,
       "data": "2026-12-18",
       "dia_rotulo": "18/12",
       "horario": null,
