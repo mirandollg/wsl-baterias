@@ -1,21 +1,21 @@
 {
-  "atualizado_em": "19/12/2026 10:33",
+  "atualizado_em": "19/12/2026 14:53",
   "evento": {
     "nome": "Lexus Pipe Masters",
     "id": "446",
     "inicio": "2026-12-08",
     "fim": "2026-12-20"
   },
-  "call": "19/12 às 14:30",
+  "call": "18/12 às 15:00",
   "transmissao": {
     "youtube": "https://www.youtube.com/@wsl/live",
     "site": "https://www.worldsurfleague.com/watch",
     "tv": "sportv4"
   },
-  "status_wsl": "Standby",
-  "status_msg": "Next Call •Dec 19•7:30 AM HST",
+  "status_wsl": "Live",
+  "status_msg": "It's ON! Coverage Starts •8:00 AM HST",
   "situacao": "call",
-  "call_data": "2026-12-19",
+  "call_data": "2026-12-18",
   "passo_estimado_min": 39,
   "dias": [
     {
@@ -23,7 +23,7 @@
       "dia": "19",
       "mes": "12",
       "semana": "Sab",
-      "estado": "call",
+      "estado": "previsto",
       "qtd": 8,
       "evento": "Lexus Pipe Masters",
       "hoje": true
@@ -622,9 +622,9 @@
     "definida": true,
     "data": "2026-12-19",
     "dia_rotulo": "19/12",
-    "horario": "15:09",
-    "quando": "15:09",
-    "estado": "com_horario"
+    "horario": null,
+    "quando": "aguardando call",
+    "estado": "aguardando_call"
   },
   "baterias": [
     {
@@ -2255,9 +2255,9 @@
       "definida": true,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
-      "horario": "15:09",
-      "quando": "15:09",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
     },
     {
       "id": "114924",
@@ -2283,13 +2283,13 @@
           "avancou": false
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-finals-day-of-the-lexus-pipe-masters?jointEventId=446",
       "definida": true,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
-      "horario": "14:30",
-      "quando": "14:30",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
     },
     {
       "id": "114925",
@@ -2319,9 +2319,9 @@
       "definida": true,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
-      "horario": "15:48",
-      "quando": "15:48",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
     },
     {
       "id": "114926",
@@ -2351,9 +2351,9 @@
       "definida": true,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
-      "horario": "16:27",
-      "quando": "16:27",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
     },
     {
       "id": "114927",
@@ -2383,9 +2383,9 @@
       "definida": true,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
-      "horario": "17:06",
-      "quando": "17:06",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
     },
     {
       "id": "114928",
@@ -2415,9 +2415,9 @@
       "definida": false,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
-      "horario": "17:45",
-      "quando": "17:45",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
     },
     {
       "id": "114929",
@@ -2447,9 +2447,9 @@
       "definida": false,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
-      "horario": "18:24",
-      "quando": "18:24",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
     },
     {
       "id": "114930",
@@ -2479,9 +2479,9 @@
       "definida": false,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
-      "horario": "19:03",
-      "quando": "19:03",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "aguardando call",
+      "estado": "aguardando_call"
     }
   ]
 }
