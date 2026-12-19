@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "19/12/2026 17:55",
+  "atualizado_em": "19/12/2026 20:45",
   "evento": {
     "nome": "Lexus Pipe Masters",
     "id": "446",
@@ -13,8 +13,8 @@
     "tv": "sportv4"
   },
   "status_wsl": "Live",
-  "status_msg": "Heat in the Water • Men's Semifinals • Heat 1",
-  "situacao": "ao_vivo",
+  "status_msg": "805 Post Show",
+  "situacao": "aguardando",
   "call_data": null,
   "passo_estimado_min": 39,
   "dias": [
@@ -23,7 +23,7 @@
       "dia": "19",
       "mes": "12",
       "semana": "Sab",
-      "estado": "call",
+      "estado": "previsto",
       "qtd": 8,
       "evento": "Lexus Pipe Masters",
       "hoje": true
@@ -192,31 +192,31 @@
       },
       {
         "posicao": 2,
-        "nome": "Yago Dora",
-        "pais": "BRA",
-        "pontos": "56,610",
-        "variacao": "1"
+        "nome": "Leonardo Fioravanti",
+        "pais": "ITA",
+        "pontos": "57,515",
+        "variacao": "4"
       },
       {
         "posicao": 3,
         "nome": "Griffin Colapinto",
         "pais": "USA",
-        "pontos": "54,320",
+        "pontos": "56,895",
         "variacao": "1"
       },
       {
         "posicao": 4,
-        "nome": "Italo Ferreira",
+        "nome": "Yago Dora",
         "pais": "BRA",
-        "pontos": "53,130",
-        "variacao": "1"
+        "pontos": "56,610",
+        "variacao": "3"
       },
       {
         "posicao": 5,
-        "nome": "Leonardo Fioravanti",
-        "pais": "ITA",
-        "pontos": "51,640",
-        "variacao": "1"
+        "nome": "Italo Ferreira",
+        "pais": "BRA",
+        "pontos": "53,130",
+        "variacao": "2"
       },
       {
         "posicao": 6,
@@ -432,17 +432,17 @@
     "feminino": [
       {
         "posicao": 1,
-        "nome": "Carissa Moore",
-        "pais": "HAW",
-        "pontos": "62,850",
-        "variacao": "1"
+        "nome": "Molly Picklum",
+        "pais": "AUS",
+        "pontos": "63,950",
+        "variacao": "-"
       },
       {
         "posicao": 2,
-        "nome": "Molly Picklum",
-        "pais": "AUS",
-        "pontos": "60,650",
-        "variacao": "1"
+        "nome": "Carissa Moore",
+        "pais": "HAW",
+        "pontos": "62,850",
+        "variacao": "-"
       },
       {
         "posicao": 3,
@@ -593,70 +593,8 @@
       }
     ]
   },
-  "ao_vivo": {
-    "id": "114928",
-    "genero": "M",
-    "rodada": "Semifinal",
-    "rodada_wsl": "Semifinals",
-    "rodada_num": 6,
-    "numero": 1,
-    "status": "ao_vivo",
-    "surfistas": [
-      {
-        "nome": "Gabriel Medina",
-        "pais": "BRA",
-        "nota": "10.67",
-        "colete": "red",
-        "avancou": false
-      },
-      {
-        "nome": "Leonardo Fioravanti",
-        "pais": "ITA",
-        "nota": "14.84",
-        "colete": "blue",
-        "avancou": false
-      }
-    ],
-    "replay": "https://www.worldsurfleague.com/posts/557335/its-on-finals-day-of-the-lexus-pipe-masters?jointEventId=446",
-    "definida": true,
-    "data": "2026-12-19",
-    "dia_rotulo": "19/12",
-    "horario": "17:55",
-    "quando": "agora",
-    "estado": "com_horario"
-  },
-  "proxima": {
-    "id": "115101",
-    "genero": "F",
-    "rodada": "Final",
-    "rodada_wsl": "Final",
-    "rodada_num": 5,
-    "numero": 1,
-    "status": "aguardando",
-    "surfistas": [
-      {
-        "nome": "Carissa Moore",
-        "pais": "HAW",
-        "nota": null,
-        "colete": "red",
-        "avancou": false
-      },
-      {
-        "nome": "Molly Picklum",
-        "pais": "AUS",
-        "nota": null,
-        "colete": "yellow",
-        "avancou": false
-      }
-    ],
-    "replay": null,
-    "definida": true,
-    "data": "2026-12-19",
-    "dia_rotulo": "19/12",
-    "horario": "18:34",
-    "quando": "18:34",
-    "estado": "com_horario"
-  },
+  "ao_vivo": null,
+  "proxima": null,
   "baterias": [
     {
       "id": "115079",
@@ -2265,30 +2203,30 @@
       "rodada_wsl": "Final",
       "rodada_num": 5,
       "numero": 1,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Carissa Moore",
           "pais": "HAW",
-          "nota": null,
+          "nota": "3.40",
           "colete": "red",
           "avancou": false
         },
         {
           "nome": "Molly Picklum",
           "pais": "AUS",
-          "nota": null,
+          "nota": "8.93",
           "colete": "yellow",
-          "avancou": false
+          "avancou": true
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564531/lexus-pipe-masters-womens-final-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
-      "horario": "18:34",
-      "quando": "18:34",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114924",
@@ -2410,7 +2348,7 @@
           "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564519/lexus-pipe-masters-mens-quarterfinals-heat-4?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/564520/lexus-pipe-masters-mens-quarterfinals-heat-4-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
@@ -2425,7 +2363,7 @@
       "rodada_wsl": "Semifinals",
       "rodada_num": 6,
       "numero": 1,
-      "status": "ao_vivo",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Gabriel Medina",
@@ -2439,16 +2377,16 @@
           "pais": "ITA",
           "nota": "14.84",
           "colete": "blue",
-          "avancou": false
+          "avancou": true
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-finals-day-of-the-lexus-pipe-masters?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/564525/lexus-pipe-masters-mens-semifinals-heat-1-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
-      "horario": "17:55",
-      "quando": "agora",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114929",
@@ -2457,62 +2395,62 @@
       "rodada_wsl": "Semifinals",
       "rodada_num": 6,
       "numero": 2,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
           "nome": "Marco Mignot",
           "pais": "FRA",
-          "nota": null,
+          "nota": "13.17",
           "colete": "red",
           "avancou": false
         },
         {
           "nome": "Griffin Colapinto",
           "pais": "USA",
-          "nota": null,
+          "nota": "14.67",
           "colete": "blue",
-          "avancou": false
+          "avancou": true
         }
       ],
-      "replay": null,
+      "replay": "https://www.worldsurfleague.com/posts/564527/lexus-pipe-masters-mens-semifinals-heat-2-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
-      "horario": "19:13",
-      "quando": "19:13",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     },
     {
       "id": "114930",
       "genero": "M",
       "rodada": "Final",
-      "rodada_wsl": null,
-      "rodada_num": null,
+      "rodada_wsl": "Final",
+      "rodada_num": 7,
       "numero": 1,
-      "status": "aguardando",
+      "status": "encerrada",
       "surfistas": [
         {
-          "nome": "vencedor da SFH1",
-          "pais": null,
-          "nota": null,
+          "nome": "Leonardo Fioravanti",
+          "pais": "ITA",
+          "nota": "15.10",
           "colete": "red",
-          "avancou": false
+          "avancou": true
         },
         {
-          "nome": "vencedor da SFH2",
-          "pais": null,
-          "nota": null,
+          "nome": "Griffin Colapinto",
+          "pais": "USA",
+          "nota": "15.10",
           "colete": "blue",
           "avancou": false
         }
       ],
-      "replay": null,
-      "definida": false,
+      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-finals-day-of-the-lexus-pipe-masters?jointEventId=446",
+      "definida": true,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
-      "horario": "19:52",
-      "quando": "19:52",
-      "estado": "com_horario"
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
     }
   ]
 }
