@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "18/12/2026 22:55",
+  "atualizado_em": "19/12/2026 04:30",
   "evento": {
     "nome": "Lexus Pipe Masters",
     "id": "446",
@@ -13,21 +13,11 @@
     "tv": "sportv4"
   },
   "status_wsl": "Standby",
-  "status_msg": "Off for the Day, Next Call •Dec 19•7:30 AM HST",
+  "status_msg": "Next Call •Dec 19•7:30 AM HST",
   "situacao": "call",
   "call_data": "2026-12-19",
   "passo_estimado_min": 39,
   "dias": [
-    {
-      "data": "2026-12-18",
-      "dia": "18",
-      "mes": "12",
-      "semana": "Sex",
-      "estado": "previsto",
-      "qtd": 2,
-      "evento": "Lexus Pipe Masters",
-      "hoje": true
-    },
     {
       "data": "2026-12-19",
       "dia": "19",
@@ -36,7 +26,7 @@
       "estado": "call",
       "qtd": 8,
       "evento": "Lexus Pipe Masters",
-      "hoje": false
+      "hoje": true
     },
     {
       "data": "2026-12-20",
@@ -163,6 +153,16 @@
       "dia": "01",
       "mes": "01",
       "semana": "Sex",
+      "estado": "vazio",
+      "qtd": 0,
+      "evento": null,
+      "hoje": false
+    },
+    {
+      "data": "2027-01-02",
+      "dia": "02",
+      "mes": "01",
+      "semana": "Sab",
       "estado": "vazio",
       "qtd": 0,
       "evento": null,
