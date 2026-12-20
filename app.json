@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "19/12/2026 20:45",
+  "atualizado_em": "19/12/2026 23:26",
   "evento": {
     "nome": "Lexus Pipe Masters",
     "id": "446",
@@ -12,8 +12,8 @@
     "site": "https://www.worldsurfleague.com/watch",
     "tv": "sportv4"
   },
-  "status_wsl": "Live",
-  "status_msg": "805 Post Show",
+  "status_wsl": "Completed",
+  "status_msg": "Event Complete - Watch Replay",
   "situacao": "aguardando",
   "call_data": null,
   "passo_estimado_min": 39,
@@ -2217,7 +2217,7 @@
           "pais": "AUS",
           "nota": "8.93",
           "colete": "yellow",
-          "avancou": true
+          "avancou": false
         }
       ],
       "replay": "https://www.worldsurfleague.com/posts/564531/lexus-pipe-masters-womens-final-full-heat-replay?jointEventId=446",
@@ -2434,7 +2434,7 @@
           "pais": "ITA",
           "nota": "15.10",
           "colete": "red",
-          "avancou": true
+          "avancou": false
         },
         {
           "nome": "Griffin Colapinto",
@@ -2444,7 +2444,7 @@
           "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/557335/its-on-finals-day-of-the-lexus-pipe-masters?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/564533/lexus-pipe-masters-mens-final-full-heat-replay?jointEventId=446",
       "definida": true,
       "data": "2026-12-19",
       "dia_rotulo": "19/12",
