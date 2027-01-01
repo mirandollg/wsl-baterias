@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "31/12/2026 20:32",
+  "atualizado_em": "01/01/2027 01:00",
   "evento": {
-    "nome": "Lexus Pipe Masters",
-    "id": "446",
-    "inicio": "2026-12-08",
-    "fim": "2026-12-20"
+    "nome": "Rip Curl Pro Bells Beach",
+    "id": "436",
+    "inicio": "2027-04-01",
+    "fim": "2027-04-11"
   },
   "call": null,
   "transmissao": {
@@ -13,21 +13,11 @@
     "tv": "sportv4"
   },
   "status_wsl": "Completed",
-  "status_msg": "Event Complete - Watch Replay",
+  "status_msg": "Congratulations Gabriela Bryan & Miguel Pupo!",
   "situacao": "aguardando",
   "call_data": null,
   "passo_estimado_min": 39,
   "dias": [
-    {
-      "data": "2026-12-31",
-      "dia": "31",
-      "mes": "12",
-      "semana": "Qui",
-      "estado": "vazio",
-      "qtd": 0,
-      "evento": null,
-      "hoje": true
-    },
     {
       "data": "2027-01-01",
       "dia": "01",
@@ -36,7 +26,7 @@
       "estado": "vazio",
       "qtd": 0,
       "evento": null,
-      "hoje": false
+      "hoje": true
     },
     {
       "data": "2027-01-02",
@@ -167,9 +157,140 @@
       "qtd": 0,
       "evento": null,
       "hoje": false
+    },
+    {
+      "data": "2027-01-15",
+      "dia": "15",
+      "mes": "01",
+      "semana": "Sex",
+      "estado": "vazio",
+      "qtd": 0,
+      "evento": null,
+      "hoje": false
     }
   ],
-  "proximas_etapas": [],
+  "proximas_etapas": [
+    {
+      "id": "436",
+      "nome": "Rip Curl Pro Bells Beach",
+      "local": "Bells Beach, Victoria",
+      "pais": "AUS",
+      "inicio": "2027-04-01",
+      "fim": "2027-04-11",
+      "periodo": "1 abr a 11 abr",
+      "em_andamento": false
+    },
+    {
+      "id": "437",
+      "nome": "Margaret River Pro",
+      "local": "Margaret River",
+      "pais": "AUS",
+      "inicio": "2027-04-16",
+      "fim": "2027-04-26",
+      "periodo": "16 abr a 26 abr",
+      "em_andamento": false
+    },
+    {
+      "id": "438",
+      "nome": "Bonsoy Gold Coast Pro",
+      "local": "Gold Coast, Queensland",
+      "pais": "AUS",
+      "inicio": "2027-05-02",
+      "fim": "2027-05-12",
+      "periodo": "2 mai a 12 mai",
+      "em_andamento": false
+    },
+    {
+      "id": "494",
+      "nome": "Corona Cero New Zealand Pro",
+      "local": "Raglan",
+      "pais": "NZL",
+      "inicio": "2027-05-15",
+      "fim": "2027-05-25",
+      "periodo": "15 mai a 25 mai",
+      "em_andamento": false
+    },
+    {
+      "id": "439",
+      "nome": "Surf City El Salvador Pro",
+      "local": "Punta Roca, La Libertad",
+      "pais": "ESA",
+      "inicio": "2027-06-05",
+      "fim": "2027-06-15",
+      "periodo": "5 jun a 15 jun",
+      "em_andamento": false
+    },
+    {
+      "id": "440",
+      "nome": "VIVO Rio Pro",
+      "local": "Saquarema, Rio de Janeiro",
+      "pais": "BRA",
+      "inicio": "2027-06-19",
+      "fim": "2027-06-27",
+      "periodo": "19 jun a 27 jun",
+      "em_andamento": false
+    },
+    {
+      "id": "441",
+      "nome": "Outerknown Tahiti Pro",
+      "local": "Teahupo'o, Taiti",
+      "pais": "PYF",
+      "inicio": "2027-08-08",
+      "fim": "2027-08-18",
+      "periodo": "8 ago a 18 ago",
+      "em_andamento": false
+    },
+    {
+      "id": "442",
+      "nome": "Fiji Pro",
+      "local": "Cloudbreak, Tavarua",
+      "pais": "FJI",
+      "inicio": "2027-08-25",
+      "fim": "2027-09-04",
+      "periodo": "25 ago a 4 set",
+      "em_andamento": false
+    },
+    {
+      "id": "443",
+      "nome": "Lexus Trestles Pro",
+      "local": "Lower Trestles, California",
+      "pais": "USA",
+      "inicio": "2027-09-11",
+      "fim": "2027-09-20",
+      "periodo": "11 set a 20 set",
+      "em_andamento": false
+    },
+    {
+      "id": "445",
+      "nome": "MEO Rip Curl Pro Portugal",
+      "local": "Supertubos, Peniche",
+      "pais": "POR",
+      "inicio": "2027-10-16",
+      "fim": "2027-10-25",
+      "periodo": "16 out a 25 out",
+      "em_andamento": false
+    },
+    {
+      "id": "543",
+      "nome": "Philippines Pro",
+      "local": "Cloud 9, Siargao",
+      "pais": "PHI",
+      "inicio": "2027-10-31",
+      "fim": "2027-11-10",
+      "periodo": "31 out a 10 nov",
+      "em_andamento": false
+    },
+    {
+      "id": "446",
+      "nome": "Lexus Pipe Masters",
+      "local": "Banzai Pipeline, Oahu",
+      "pais": "HAW",
+      "inicio": "2027-12-08",
+      "fim": "2027-12-20",
+      "periodo": "8 dez a 20 dez",
+      "em_andamento": false
+    }
+  ],
   "ranking": {
     "masculino": [
       {
@@ -586,1857 +707,1857 @@
   "proxima": null,
   "baterias": [
     {
-      "id": "115079",
+      "id": "111767",
       "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
+      "rodada": "Round One",
+      "rodada_wsl": "Round One",
       "rodada_num": 1,
       "numero": 1,
       "status": "encerrada",
       "surfistas": [
+        {
+          "nome": "Yolanda Hopkins",
+          "pais": "POR",
+          "nota": "9.60",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Sally Fitzgibbons",
+          "pais": "AUS",
+          "nota": "11.84",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553837/rip-curl-pro-bells-beach-womens-round-one-heat-1-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111732",
+      "genero": "M",
+      "rodada": "Round One",
+      "rodada_wsl": "Round One",
+      "rodada_num": 1,
+      "numero": 1,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Mateus Herdy",
+          "pais": "BRA",
+          "nota": "13.80",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Liam O'Brien",
+          "pais": "AUS",
+          "nota": "13.24",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553802/rip-curl-pro-bells-beach-mens-round-one-heat-1-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111768",
+      "genero": "F",
+      "rodada": "Round One",
+      "rodada_wsl": "Round One",
+      "rodada_num": 1,
+      "numero": 2,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Tya Zebrowski",
+          "pais": "FRA",
+          "nota": "12.16",
+          "colete": "red",
+          "avancou": false
+        },
         {
           "nome": "Alyssa Spencer",
           "pais": "USA",
-          "nota": "3.57",
+          "nota": "13.76",
           "colete": "blue",
           "avancou": true
-        },
-        {
-          "nome": "Stephanie Gilmore",
-          "pais": "AUS",
-          "nota": "1.73",
-          "colete": "white",
-          "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564246/lexus-pipe-masters-womens-round-1-heat-1-full-heat-replay?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/553840/rip-curl-pro-bells-beach-womens-round-one-heat-2-full-heat-replay?jointEventId=436",
       "definida": true,
-      "data": "2026-12-15",
-      "dia_rotulo": "15/12",
+      "data": null,
+      "dia_rotulo": null,
       "horario": null,
       "quando": "encerrada",
       "estado": "encerrada"
     },
     {
-      "id": "114896",
+      "id": "111733",
       "genero": "M",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 1,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Matthew McGillivray",
-          "pais": "RSA",
-          "nota": "3.30",
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "John John Florence",
-          "pais": null,
-          "nota": "13.56",
-          "colete": "green",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564128/lexus-pipe-masters-mens-round-1-heat-1-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115080",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
+      "rodada": "Round One",
+      "rodada_wsl": "Round One",
       "rodada_num": 1,
       "numero": 2,
       "status": "encerrada",
       "surfistas": [
         {
-          "nome": "Anat Lelior",
-          "pais": "ISR",
-          "nota": "3.27",
+          "nome": "Oscar Berry",
+          "pais": "AUS",
+          "nota": "6.30",
           "colete": "red",
           "avancou": false
         },
+        {
+          "nome": "Dane Henry",
+          "pais": null,
+          "nota": "13.66",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553813/rip-curl-pro-bells-beach-mens-round-one-heat-2-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111769",
+      "genero": "F",
+      "rodada": "Round One",
+      "rodada_wsl": "Round One",
+      "rodada_num": 1,
+      "numero": 3,
+      "status": "encerrada",
+      "surfistas": [
         {
           "nome": "Brisa Hennessy",
           "pais": "CRC",
-          "nota": "8.26",
-          "colete": "green",
+          "nota": "9.10",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Francisca Veselko",
+          "pais": "POR",
+          "nota": "12.67",
+          "colete": "blue",
           "avancou": true
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564249/lexus-pipe-masters-womens-round-1-heat-2-full-heat-replay?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/553839/rip-curl-pro-bells-beach-womens-round-one-heat-3-full-heat-replay?jointEventId=436",
       "definida": true,
-      "data": "2026-12-15",
-      "dia_rotulo": "15/12",
+      "data": null,
+      "dia_rotulo": null,
       "horario": null,
       "quando": "encerrada",
       "estado": "encerrada"
     },
     {
-      "id": "114897",
+      "id": "111734",
       "genero": "M",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
+      "rodada": "Round One",
+      "rodada_wsl": "Round One",
       "rodada_num": 1,
-      "numero": 2,
+      "numero": 3,
       "status": "encerrada",
       "surfistas": [
         {
           "nome": "Luke Thompson",
           "pais": "RSA",
-          "nota": "0.40",
-          "colete": "blue",
-          "avancou": false
-        },
-        {
-          "nome": "Oscar Berry",
-          "pais": "AUS",
-          "nota": "6.54",
-          "colete": "white",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564132/lexus-pipe-masters-mens-round-1-heat-2-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115081",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 3,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Yolanda Hopkins",
-          "pais": "POR",
-          "nota": null,
+          "nota": "14.67",
           "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Event seed #19",
-          "pais": null,
-          "nota": null,
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": null,
-      "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114898",
-      "genero": "M",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 3,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Eli Hanneman",
-          "pais": "HAW",
-          "nota": "2.84",
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Ian Gentil",
-          "pais": null,
-          "nota": "5.00",
-          "colete": "green",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564134/lexus-pipe-masters-mens-round-1-heat-3-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115082",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 4,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Tyler Wright",
-          "pais": "AUS",
-          "nota": "6.83",
-          "colete": "blue",
-          "avancou": true
-        },
-        {
-          "nome": "Sally Fitzgibbons",
-          "pais": "AUS",
-          "nota": "3.44",
-          "colete": "white",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564254/lexus-pipe-masters-womens-round-1-heat-4-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-15",
-      "dia_rotulo": "15/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114899",
-      "genero": "M",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 4,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Joel Vaughan",
-          "pais": "AUS",
-          "nota": "2.10",
-          "colete": "blue",
-          "avancou": false
-        },
-        {
-          "nome": "Luke Tema",
-          "pais": null,
-          "nota": "4.90",
-          "colete": "white",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564135/lexus-pipe-masters-mens-round-1-heat-4-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115083",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 5,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Caroline Marks",
-          "pais": "USA",
-          "nota": "5.33",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Bella Kenworthy",
-          "pais": "USA",
-          "nota": "2.97",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564253/lexus-pipe-masters-womens-round-1-heat-5-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-15",
-      "dia_rotulo": "15/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115084",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 6,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Nadia Erostarbe",
-          "pais": "ESP",
-          "nota": "6.00",
-          "colete": "blue",
-          "avancou": true
-        },
-        {
-          "nome": "Francisca Veselko",
-          "pais": "POR",
-          "nota": "2.36",
-          "colete": "white",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564256/lexus-pipe-masters-womens-round-1-heat-6-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-15",
-      "dia_rotulo": "15/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115085",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 7,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Bettylou Sakura Johnson",
-          "pais": "HAW",
-          "nota": "1.50",
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Eweleiula Wong",
-          "pais": null,
-          "nota": "6.77",
-          "colete": "green",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564258/lexus-pipe-masters-womens-round-1-heat-7-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-15",
-      "dia_rotulo": "15/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115086",
-      "genero": "F",
-      "rodada": "Rodada 1",
-      "rodada_wsl": "Round 1",
-      "rodada_num": 1,
-      "numero": 8,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Isabella Nichols",
-          "pais": "AUS",
-          "nota": "6.60",
-          "colete": "blue",
-          "avancou": true
-        },
-        {
-          "nome": "Moana Jones Wong",
-          "pais": null,
-          "nota": "4.53",
-          "colete": "white",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564261/lexus-pipe-masters-womens-round-1-heat-8-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-15",
-      "dia_rotulo": "15/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115087",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 1,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Carissa Moore",
-          "pais": "HAW",
-          "nota": "3.94",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Brisa Hennessy",
-          "pais": "CRC",
-          "nota": "3.36",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564264/lexus-pipe-masters-womens-round-2-heat-1-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-15",
-      "dia_rotulo": "15/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114900",
-      "genero": "M",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 1,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Barron Mamiya",
-          "pais": "HAW",
-          "nota": "12.34",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Rio Waida",
-          "pais": "INA",
-          "nota": "7.10",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564139/lexus-pipe-masters-mens-round-2-heat-1-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-10",
-      "dia_rotulo": "10/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115088",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 2,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Erin Brooks",
-          "pais": "CAN",
-          "nota": "1.76",
-          "colete": "blue",
-          "avancou": false
-        },
-        {
-          "nome": "Caroline Marks",
-          "pais": "USA",
-          "nota": "4.90",
-          "colete": "white",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564266/lexus-pipe-masters-womens-round-2-heat-2-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-15",
-      "dia_rotulo": "15/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114901",
-      "genero": "M",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 2,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Jake Marshall",
-          "pais": "USA",
-          "nota": "6.00",
-          "colete": "blue",
-          "avancou": true
-        },
-        {
-          "nome": "Alejo Muniz",
-          "pais": "BRA",
-          "nota": "1.73",
-          "colete": "white",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564386/lexus-pipe-masters-mens-round-2-heat-2-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115089",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 3,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Caitlin Simmers",
-          "pais": "USA",
-          "nota": "11.84",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Yolanda Hopkins",
-          "pais": "POR",
-          "nota": "1.87",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564268/lexus-pipe-masters-womens-round-2-heat-3-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114902",
-      "genero": "M",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 3,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Marco Mignot",
-          "pais": "FRA",
-          "nota": "14.87",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "John John Florence",
-          "pais": null,
-          "nota": "12.93",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564387/lexus-pipe-masters-mens-round-2-heat-3-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115090",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 4,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Luana Silva",
-          "pais": "BRA",
-          "nota": "6.16",
-          "colete": "blue",
-          "avancou": true
-        },
-        {
-          "nome": "Eweleiula Wong",
-          "pais": null,
-          "nota": "3.14",
-          "colete": "white",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564272/lexus-pipe-masters-womens-round-2-heat-4-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114903",
-      "genero": "M",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 4,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Morgan Cibilic",
-          "pais": "AUS",
-          "nota": "5.47",
-          "colete": "blue",
-          "avancou": false
-        },
-        {
-          "nome": "Oscar Berry",
-          "pais": "AUS",
-          "nota": "9.60",
-          "colete": "white",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564388/lexus-pipe-masters-mens-round-2-heat-4?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115091",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 5,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Molly Picklum",
-          "pais": "AUS",
-          "nota": "9.00",
-          "colete": "yellow",
-          "avancou": true
-        },
-        {
-          "nome": "Alyssa Spencer",
-          "pais": "USA",
-          "nota": "2.47",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564276/lexus-pipe-masters-womens-round-2-heat-5-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114904",
-      "genero": "M",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 5,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Crosby Colapinto",
-          "pais": "USA",
-          "nota": "13.50",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Mateus Herdy",
-          "pais": "BRA",
-          "nota": "8.00",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564393/lexus-pipe-masters-mens-round-2-heat-5-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115092",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 6,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Lakey Peterson",
-          "pais": "USA",
-          "nota": "3.67",
-          "colete": "blue",
-          "avancou": false
-        },
-        {
-          "nome": "Isabella Nichols",
-          "pais": "AUS",
-          "nota": "5.03",
-          "colete": "white",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564278/lexus-pipe-masters-womens-round-2-heat-6-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114905",
-      "genero": "M",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 6,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Filipe Toledo",
-          "pais": "BRA",
-          "nota": "7.16",
-          "colete": "blue",
-          "avancou": false
-        },
-        {
-          "nome": "Ian Gentil",
-          "pais": null,
-          "nota": "9.67",
-          "colete": "white",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564397/lexus-pipe-masters-mens-round-2-heat-6-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115093",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 7,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Gabriela Bryan",
-          "pais": "HAW",
-          "nota": "4.74",
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Tyler Wright",
-          "pais": "AUS",
-          "nota": "9.33",
-          "colete": "green",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564281/lexus-pipe-masters-womens-round-2-heat-7-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114906",
-      "genero": "M",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 7,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Callum Robson",
-          "pais": "AUS",
-          "nota": "7.13",
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Luke Tema",
-          "pais": null,
-          "nota": "11.74",
-          "colete": "green",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564396/lexus-pipe-masters-mens-round-2-heat-7-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115094",
-      "genero": "F",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 8,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Sawyer Lindblad",
-          "pais": "USA",
-          "nota": "6.33",
-          "colete": "blue",
-          "avancou": false
-        },
-        {
-          "nome": "Nadia Erostarbe",
-          "pais": "ESP",
-          "nota": "6.90",
-          "colete": "white",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564284/lexus-pipe-masters-womens-round-2-heat-8-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114907",
-      "genero": "M",
-      "rodada": "Rodada 2",
-      "rodada_wsl": "Round 2",
-      "rodada_num": 2,
-      "numero": 8,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Joao Chianca",
-          "pais": "BRA",
-          "nota": "13.17",
-          "colete": "blue",
           "avancou": true
         },
         {
           "nome": "Ramzi Boukhiam",
           "pais": "MAR",
-          "nota": "8.67",
-          "colete": "white",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564399/lexus-pipe-masters-mens-round-2-heat-8-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115095",
-      "genero": "F",
-      "rodada": "Quartas de final",
-      "rodada_wsl": "Quarterfinals",
-      "rodada_num": 3,
-      "numero": 1,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Carissa Moore",
-          "pais": "HAW",
-          "nota": "9.90",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Caroline Marks",
-          "pais": "USA",
-          "nota": "7.66",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564295/lexus-pipe-masters-womens-quarterfinals-heat-1-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114908",
-      "genero": "M",
-      "rodada": "Rodada 3",
-      "rodada_wsl": "Round 3",
-      "rodada_num": 3,
-      "numero": 1,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Kauli Vaast",
-          "pais": "FRA",
-          "nota": "15.70",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Barron Mamiya",
-          "pais": "HAW",
-          "nota": "11.77",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564409/lexus-pipe-masters-mens-round-3-heat-1-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115096",
-      "genero": "F",
-      "rodada": "Quartas de final",
-      "rodada_wsl": "Quarterfinals",
-      "rodada_num": 3,
-      "numero": 2,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Caitlin Simmers",
-          "pais": "USA",
-          "nota": "3.27",
-          "colete": "blue",
-          "avancou": false
-        },
-        {
-          "nome": "Luana Silva",
-          "pais": "BRA",
-          "nota": "8.10",
-          "colete": "white",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564293/lexus-pipe-masters-womens-quarterfinals-heat-2-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114909",
-      "genero": "M",
-      "rodada": "Rodada 3",
-      "rodada_wsl": "Round 3",
-      "rodada_num": 3,
-      "numero": 2,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "George Pittar",
-          "pais": "AUS",
-          "nota": "12.50",
-          "colete": "blue",
-          "avancou": false
-        },
-        {
-          "nome": "Jake Marshall",
-          "pais": "USA",
-          "nota": "17.10",
-          "colete": "white",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564411/lexus-pipe-masters-mens-round-3-heat-2-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115097",
-      "genero": "F",
-      "rodada": "Quartas de final",
-      "rodada_wsl": "Quarterfinals",
-      "rodada_num": 3,
-      "numero": 3,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Molly Picklum",
-          "pais": "AUS",
-          "nota": "10.50",
-          "colete": "yellow",
-          "avancou": true
-        },
-        {
-          "nome": "Isabella Nichols",
-          "pais": "AUS",
-          "nota": "6.17",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564298/lexus-pipe-masters-womens-quarterfinals-heat-3-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114910",
-      "genero": "M",
-      "rodada": "Rodada 3",
-      "rodada_wsl": "Round 3",
-      "rodada_num": 3,
-      "numero": 3,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Cole Houshmand",
-          "pais": "USA",
-          "nota": "8.94",
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Marco Mignot",
-          "pais": "FRA",
           "nota": "12.00",
-          "colete": "green",
-          "avancou": true
+          "colete": "blue",
+          "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564413/lexus-pipe-masters-mens-round-3-heat-3-full-heat-replay?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/553819/rip-curl-pro-bells-beach-mens-round-one-heat-3-full-heat-replay?jointEventId=436",
       "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
+      "data": null,
+      "dia_rotulo": null,
       "horario": null,
       "quando": "encerrada",
       "estado": "encerrada"
     },
     {
-      "id": "115098",
+      "id": "111770",
       "genero": "F",
-      "rodada": "Quartas de final",
-      "rodada_wsl": "Quarterfinals",
-      "rodada_num": 3,
+      "rodada": "Round One",
+      "rodada_wsl": "Round One",
+      "rodada_num": 1,
       "numero": 4,
       "status": "encerrada",
       "surfistas": [
         {
-          "nome": "Tyler Wright",
-          "pais": "AUS",
-          "nota": "6.33",
-          "colete": "blue",
-          "avancou": true
+          "nome": "Bella Kenworthy",
+          "pais": "USA",
+          "nota": "10.67",
+          "colete": "red",
+          "avancou": false
         },
         {
           "nome": "Nadia Erostarbe",
           "pais": "ESP",
-          "nota": "5.77",
-          "colete": "white",
-          "avancou": false
+          "nota": "11.40",
+          "colete": "blue",
+          "avancou": true
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564299/lexus-pipe-masters-womens-quarterfinals-heat-4-full-heat-replay?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/553842/rip-curl-pro-bells-beach-womens-round-one-heat-4-full-heat-replay?jointEventId=436",
       "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
+      "data": null,
+      "dia_rotulo": null,
       "horario": null,
       "quando": "encerrada",
       "estado": "encerrada"
     },
     {
-      "id": "114911",
+      "id": "111735",
       "genero": "M",
-      "rodada": "Rodada 3",
-      "rodada_wsl": "Round 3",
-      "rodada_num": 3,
+      "rodada": "Round One",
+      "rodada_wsl": "Round One",
+      "rodada_num": 1,
       "numero": 4,
       "status": "encerrada",
       "surfistas": [
         {
-          "nome": "Connor O'Leary",
-          "pais": "JPN",
-          "nota": "13.50",
-          "colete": "blue",
-          "avancou": true
-        },
-        {
-          "nome": "Oscar Berry",
-          "pais": "AUS",
-          "nota": "9.67",
-          "colete": "white",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564422/lexus-pipe-masters-mens-round-3-heat-4-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114912",
-      "genero": "M",
-      "rodada": "Rodada 3",
-      "rodada_wsl": "Round 3",
-      "rodada_num": 3,
-      "numero": 5,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Jack Robinson",
-          "pais": "AUS",
-          "nota": "18.17",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Crosby Colapinto",
-          "pais": "USA",
-          "nota": "13.44",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564423/lexus-pipe-masters-mens-round-3-heat-5-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114913",
-      "genero": "M",
-      "rodada": "Rodada 3",
-      "rodada_wsl": "Round 3",
-      "rodada_num": 3,
-      "numero": 6,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Seth Moniz",
-          "pais": "HAW",
-          "nota": "12.00",
-          "colete": "blue",
-          "avancou": true
-        },
-        {
-          "nome": "Ian Gentil",
-          "pais": null,
-          "nota": "6.17",
-          "colete": "white",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564425/lexus-pipe-masters-mens-round-3-heat-6-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114914",
-      "genero": "M",
-      "rodada": "Rodada 3",
-      "rodada_wsl": "Round 3",
-      "rodada_num": 3,
-      "numero": 7,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Liam O'Brien",
-          "pais": "AUS",
-          "nota": "14.66",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Luke Tema",
-          "pais": null,
-          "nota": "12.50",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564427/lexus-pipe-masters-mens-round-3-heat-7-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114915",
-      "genero": "M",
-      "rodada": "Rodada 3",
-      "rodada_wsl": "Round 3",
-      "rodada_num": 3,
-      "numero": 8,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Samuel Pupo",
-          "pais": "BRA",
-          "nota": "10.10",
-          "colete": "blue",
-          "avancou": false
-        },
-        {
-          "nome": "Joao Chianca",
-          "pais": "BRA",
-          "nota": "12.60",
-          "colete": "white",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564440/lexus-pipe-masters-mens-round-3-heat-8-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115099",
-      "genero": "F",
-      "rodada": "Semifinal",
-      "rodada_wsl": "Semifinals",
-      "rodada_num": 4,
-      "numero": 1,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Carissa Moore",
-          "pais": "HAW",
-          "nota": "12.83",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Luana Silva",
-          "pais": "BRA",
-          "nota": "5.90",
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564303/lexus-pipe-masters-womens-semifinals-heat-1-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114916",
-      "genero": "M",
-      "rodada": "Rodada 4",
-      "rodada_wsl": "Round 4",
-      "rodada_num": 4,
-      "numero": 1,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Ethan Ewing",
-          "pais": "AUS",
-          "nota": "13.84",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Jake Marshall",
-          "pais": "USA",
-          "nota": "10.20",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564437/lexus-pipe-masters-mens-round-4-heat-1-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115100",
-      "genero": "F",
-      "rodada": "Semifinal",
-      "rodada_wsl": "Semifinals",
-      "rodada_num": 4,
-      "numero": 2,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Molly Picklum",
-          "pais": "AUS",
-          "nota": "15.00",
-          "colete": "yellow",
-          "avancou": true
-        },
-        {
-          "nome": "Tyler Wright",
-          "pais": "AUS",
-          "nota": "1.93",
-          "colete": "blue",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564326/lexus-pipe-masters-womens-semifinals-heat-2-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-16",
-      "dia_rotulo": "16/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114917",
-      "genero": "M",
-      "rodada": "Rodada 4",
-      "rodada_wsl": "Round 4",
-      "rodada_num": 4,
-      "numero": 2,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Gabriel Medina",
-          "pais": "BRA",
-          "nota": "14.27",
-          "colete": "blue",
-          "avancou": true
-        },
-        {
-          "nome": "Connor O'Leary",
-          "pais": "JPN",
-          "nota": "11.67",
-          "colete": "white",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564442/lexus-pipe-masters-mens-round-4-heat-2-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114918",
-      "genero": "M",
-      "rodada": "Rodada 4",
-      "rodada_wsl": "Round 4",
-      "rodada_num": 4,
-      "numero": 3,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Leonardo Fioravanti",
-          "pais": "ITA",
-          "nota": "15.07",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Kauli Vaast",
-          "pais": "FRA",
-          "nota": "2.10",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564443/lexus-pipe-masters-mens-round-4-heat-3-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114919",
-      "genero": "M",
-      "rodada": "Rodada 4",
-      "rodada_wsl": "Round 4",
-      "rodada_num": 4,
-      "numero": 4,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Italo Ferreira",
-          "pais": "BRA",
-          "nota": "15.16",
-          "colete": "blue",
-          "avancou": true
-        },
-        {
-          "nome": "Seth Moniz",
-          "pais": "HAW",
-          "nota": "10.43",
-          "colete": "white",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564450/lexus-pipe-masters-mens-round-4-heat-4-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114920",
-      "genero": "M",
-      "rodada": "Rodada 4",
-      "rodada_wsl": "Round 4",
-      "rodada_num": 4,
-      "numero": 5,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Yago Dora",
-          "pais": "BRA",
-          "nota": "3.13",
-          "colete": "yellow",
-          "avancou": false
-        },
-        {
-          "nome": "Marco Mignot",
-          "pais": "FRA",
-          "nota": "14.20",
-          "colete": "green",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564458/lexus-pipe-masters-mens-round-4-heat-5-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114921",
-      "genero": "M",
-      "rodada": "Rodada 4",
-      "rodada_wsl": "Round 4",
-      "rodada_num": 4,
-      "numero": 6,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Kanoa Igarashi",
-          "pais": "JPN",
-          "nota": "14.43",
-          "colete": "blue",
-          "avancou": false
-        },
-        {
-          "nome": "Jack Robinson",
-          "pais": "AUS",
-          "nota": "15.33",
-          "colete": "white",
-          "avancou": true
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564468/lexus-pipe-masters-mens-round-4-heat-6-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-17",
-      "dia_rotulo": "17/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114922",
-      "genero": "M",
-      "rodada": "Rodada 4",
-      "rodada_wsl": "Round 4",
-      "rodada_num": 4,
-      "numero": 7,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Griffin Colapinto",
-          "pais": "USA",
-          "nota": "15.50",
-          "colete": "red",
-          "avancou": true
-        },
-        {
-          "nome": "Liam O'Brien",
-          "pais": "AUS",
-          "nota": "14.94",
-          "colete": "green",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564476/lexus-pipe-masters-mens-round-4-heat-7-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-18",
-      "dia_rotulo": "18/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114923",
-      "genero": "M",
-      "rodada": "Rodada 4",
-      "rodada_wsl": "Round 4",
-      "rodada_num": 4,
-      "numero": 8,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Miguel Pupo",
-          "pais": "BRA",
-          "nota": "14.26",
-          "colete": "blue",
-          "avancou": true
-        },
-        {
-          "nome": "Joao Chianca",
-          "pais": "BRA",
-          "nota": "11.00",
-          "colete": "white",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564477/lexus-pipe-masters-mens-round-4-heat-8-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-18",
-      "dia_rotulo": "18/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "115101",
-      "genero": "F",
-      "rodada": "Final",
-      "rodada_wsl": "Final",
-      "rodada_num": 5,
-      "numero": 1,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Carissa Moore",
-          "pais": "HAW",
-          "nota": "3.40",
-          "colete": "red",
-          "avancou": false
-        },
-        {
-          "nome": "Molly Picklum",
-          "pais": "AUS",
-          "nota": "8.93",
-          "colete": "yellow",
-          "avancou": false
-        }
-      ],
-      "replay": "https://www.worldsurfleague.com/posts/564531/lexus-pipe-masters-womens-final-full-heat-replay?jointEventId=446",
-      "definida": true,
-      "data": "2026-12-19",
-      "dia_rotulo": "19/12",
-      "horario": null,
-      "quando": "encerrada",
-      "estado": "encerrada"
-    },
-    {
-      "id": "114924",
-      "genero": "M",
-      "rodada": "Quartas de final",
-      "rodada_wsl": "Quarterfinals",
-      "rodada_num": 5,
-      "numero": 1,
-      "status": "encerrada",
-      "surfistas": [
-        {
-          "nome": "Ethan Ewing",
+          "nome": "Callum Robson",
           "pais": "AUS",
           "nota": "10.27",
           "colete": "red",
           "avancou": false
         },
         {
-          "nome": "Gabriel Medina",
-          "pais": "BRA",
-          "nota": "12.50",
+          "nome": "Xavier Huxtable",
+          "pais": null,
+          "nota": "12.94",
           "colete": "blue",
           "avancou": true
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564510/lexus-pipe-masters-mens-quarterfinals-heat-1-full-heat-replay?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/553827/rip-curl-pro-bells-beach-mens-round-one-heat-4-full-heat-replay?jointEventId=436",
       "definida": true,
-      "data": "2026-12-19",
-      "dia_rotulo": "19/12",
+      "data": null,
+      "dia_rotulo": null,
       "horario": null,
       "quando": "encerrada",
       "estado": "encerrada"
     },
     {
-      "id": "114925",
+      "id": "111771",
+      "genero": "F",
+      "rodada": "Round One",
+      "rodada_wsl": "Round One",
+      "rodada_num": 1,
+      "numero": 5,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Vahine Fierro",
+          "pais": "FRA",
+          "nota": "13.50",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Anat Lelior",
+          "pais": "ISR",
+          "nota": "13.83",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553847/rip-curl-pro-bells-beach-womens-round-one-heat-5-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111772",
+      "genero": "F",
+      "rodada": "Round One",
+      "rodada_wsl": "Round One",
+      "rodada_num": 1,
+      "numero": 6,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Sawyer Lindblad",
+          "pais": "USA",
+          "nota": "8.00",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Carissa Moore",
+          "pais": "HAW",
+          "nota": "11.50",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553849/rip-curl-pro-bells-beach-womens-round-one-heat-6-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111773",
+      "genero": "F",
+      "rodada": "Round One",
+      "rodada_wsl": "Round One",
+      "rodada_num": 1,
+      "numero": 7,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Luana Silva",
+          "pais": "BRA",
+          "nota": "11.83",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Stephanie Gilmore",
+          "pais": "AUS",
+          "nota": "6.10",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553855/rip-curl-pro-bells-beach-womens-round-one-heat-7-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111774",
+      "genero": "F",
+      "rodada": "Round One",
+      "rodada_wsl": "Round One",
+      "rodada_num": 1,
+      "numero": 8,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Lakey Peterson",
+          "pais": "USA",
+          "nota": "11.73",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Ellie Harrison",
+          "pais": null,
+          "nota": "9.60",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553860/rip-curl-pro-bells-beach-womens-round-one-heat-8-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111775",
+      "genero": "F",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 1,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Caroline Marks",
+          "pais": "USA",
+          "nota": "11.20",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Alyssa Spencer",
+          "pais": "USA",
+          "nota": "14.00",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554037/rip-curl-pro-bells-beach-womens-round-two-heat-1-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111736",
       "genero": "M",
-      "rodada": "Quartas de final",
-      "rodada_wsl": "Quarterfinals",
-      "rodada_num": 5,
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 1,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Miguel Pupo",
+          "pais": "BRA",
+          "nota": "14.17",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Joel Vaughan",
+          "pais": "AUS",
+          "nota": "12.07",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553864/rip-curl-pro-bells-beach-mens-round-two-heat-1-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111776",
+      "genero": "F",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
       "numero": 2,
       "status": "encerrada",
       "surfistas": [
         {
-          "nome": "Leonardo Fioravanti",
-          "pais": "ITA",
-          "nota": "9.93",
+          "nome": "Bettylou Sakura Johnson",
+          "pais": "HAW",
+          "nota": "10.93",
           "colete": "red",
           "avancou": true
         },
         {
-          "nome": "Italo Ferreira",
-          "pais": "BRA",
-          "nota": "6.50",
+          "nome": "Anat Lelior",
+          "pais": "ISR",
+          "nota": "6.76",
           "colete": "blue",
           "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564514/lexus-pipe-masters-mens-quarterfinals-heat-2-full-heat-replay?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/554041/rip-curl-pro-bells-beach-womens-round-two-heat-2-full-heat-replay?jointEventId=436",
       "definida": true,
-      "data": "2026-12-19",
-      "dia_rotulo": "19/12",
+      "data": null,
+      "dia_rotulo": null,
       "horario": null,
       "quando": "encerrada",
       "estado": "encerrada"
     },
     {
-      "id": "114926",
+      "id": "111737",
       "genero": "M",
-      "rodada": "Quartas de final",
-      "rodada_wsl": "Quarterfinals",
-      "rodada_num": 5,
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 2,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Ethan Ewing",
+          "pais": "AUS",
+          "nota": "12.34",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "George Pittar",
+          "pais": "AUS",
+          "nota": "14.57",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553869/rip-curl-pro-bells-beach-mens-round-two-heat-2-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111777",
+      "genero": "F",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
       "numero": 3,
       "status": "encerrada",
       "surfistas": [
         {
-          "nome": "Marco Mignot",
-          "pais": "FRA",
-          "nota": "17.33",
+          "nome": "Gabriela Bryan",
+          "pais": "HAW",
+          "nota": "15.66",
           "colete": "red",
           "avancou": true
         },
         {
-          "nome": "Jack Robinson",
-          "pais": "AUS",
-          "nota": "15.33",
+          "nome": "Francisca Veselko",
+          "pais": "POR",
+          "nota": "6.00",
           "colete": "blue",
           "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564518/lexus-pipe-masters-mens-quarterfinals-heat-3-full-heat-replay?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/554044/rip-curl-pro-bells-beach-womens-round-two-heat-3-full-heat-replay?jointEventId=436",
       "definida": true,
-      "data": "2026-12-19",
-      "dia_rotulo": "19/12",
+      "data": null,
+      "dia_rotulo": null,
       "horario": null,
       "quando": "encerrada",
       "estado": "encerrada"
     },
     {
-      "id": "114927",
+      "id": "111738",
       "genero": "M",
-      "rodada": "Quartas de final",
-      "rodada_wsl": "Quarterfinals",
-      "rodada_num": 5,
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 3,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Jordy Smith",
+          "pais": "RSA",
+          "nota": "14.80",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Luke Thompson",
+          "pais": "RSA",
+          "nota": "12.33",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553902/rip-curl-pro-bells-beach-mens-round-two-heat-3-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111778",
+      "genero": "F",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
       "numero": 4,
       "status": "encerrada",
       "surfistas": [
         {
-          "nome": "Griffin Colapinto",
+          "nome": "Tyler Wright",
+          "pais": "AUS",
+          "nota": "13.76",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Luana Silva",
+          "pais": "BRA",
+          "nota": "15.26",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554046/rip-curl-pro-bells-beach-womens-round-two-heat-4-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111739",
+      "genero": "M",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 4,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Barron Mamiya",
+          "pais": "HAW",
+          "nota": "11.16",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Seth Moniz",
+          "pais": "HAW",
+          "nota": "9.93",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553904/rip-curl-pro-bells-beach-mens-round-two-heat-4-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111779",
+      "genero": "F",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 5,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Molly Picklum",
+          "pais": "AUS",
+          "nota": "16.50",
+          "colete": "yellow",
+          "avancou": true
+        },
+        {
+          "nome": "Sally Fitzgibbons",
+          "pais": "AUS",
+          "nota": "7.34",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554049/rip-curl-pro-bells-beach-womens-round-two-heat-5-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111740",
+      "genero": "M",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 5,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Jake Marshall",
           "pais": "USA",
           "nota": "10.83",
           "colete": "red",
           "avancou": true
         },
         {
-          "nome": "Miguel Pupo",
+          "nome": "Joao Chianca",
           "pais": "BRA",
-          "nota": "1.90",
+          "nota": "10.64",
           "colete": "blue",
           "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564520/lexus-pipe-masters-mens-quarterfinals-heat-4-full-heat-replay?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/553909/rip-curl-pro-bells-beach-mens-round-two-heat-5-full-heat-replay?jointEventId=436",
       "definida": true,
-      "data": "2026-12-19",
-      "dia_rotulo": "19/12",
+      "data": null,
+      "dia_rotulo": null,
       "horario": null,
       "quando": "encerrada",
       "estado": "encerrada"
     },
     {
-      "id": "114928",
+      "id": "111780",
+      "genero": "F",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 6,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Erin Brooks",
+          "pais": "CAN",
+          "nota": "15.23",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Lakey Peterson",
+          "pais": "USA",
+          "nota": "15.83",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554065/rip-curl-pro-bells-beach-womens-round-two-heat-6-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111741",
       "genero": "M",
-      "rodada": "Semifinal",
-      "rodada_wsl": "Semifinals",
-      "rodada_num": 6,
-      "numero": 1,
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 6,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Griffin Colapinto",
+          "pais": "USA",
+          "nota": "15.26",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Dane Henry",
+          "pais": null,
+          "nota": "15.00",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553908/rip-curl-pro-bells-beach-mens-round-two-heat-6-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111781",
+      "genero": "F",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 7,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Caitlin Simmers",
+          "pais": "USA",
+          "nota": "11.20",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Nadia Erostarbe",
+          "pais": "ESP",
+          "nota": "10.56",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554070/rip-curl-pro-bells-beach-womens-round-two-heat-7-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111742",
+      "genero": "M",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 7,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Cole Houshmand",
+          "pais": "USA",
+          "nota": "7.63",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Alejo Muniz",
+          "pais": "BRA",
+          "nota": "11.56",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/553913/rip-curl-pro-bells-beach-mens-round-two-heat-7-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111782",
+      "genero": "F",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 8,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Isabella Nichols",
+          "pais": "AUS",
+          "nota": "16.27",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Carissa Moore",
+          "pais": "HAW",
+          "nota": "15.07",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554074/rip-curl-pro-bells-beach-womens-round-two-heat-8-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111743",
+      "genero": "M",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 8,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Kanoa Igarashi",
+          "pais": "JPN",
+          "nota": "12.23",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Morgan Cibilic",
+          "pais": "AUS",
+          "nota": "11.17",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554004/rip-curl-pro-bells-beach-mens-round-two-heat-8-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111744",
+      "genero": "M",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 9,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Yago Dora",
+          "pais": "BRA",
+          "nota": "13.34",
+          "colete": "yellow",
+          "avancou": true
+        },
+        {
+          "nome": "Mateus Herdy",
+          "pais": "BRA",
+          "nota": "10.66",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554006/rip-curl-pro-bells-beach-mens-round-two-heat-9-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111745",
+      "genero": "M",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 10,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Crosby Colapinto",
+          "pais": "USA",
+          "nota": "10.53",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Marco Mignot",
+          "pais": "FRA",
+          "nota": "11.83",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554009/rip-curl-pro-bells-beach-mens-round-two-heat-10-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111746",
+      "genero": "M",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 11,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Leonardo Fioravanti",
+          "pais": "ITA",
+          "nota": "11.67",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Kauli Vaast",
+          "pais": "FRA",
+          "nota": "11.60",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554013/rip-curl-pro-bells-beach-mens-round-two-heat-11-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111747",
+      "genero": "M",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 12,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Filipe Toledo",
+          "pais": "BRA",
+          "nota": "14.00",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Eli Hanneman",
+          "pais": "HAW",
+          "nota": "10.10",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554015/rip-curl-pro-bells-beach-mens-round-two-heat-12-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111748",
+      "genero": "M",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 13,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Italo Ferreira",
+          "pais": "BRA",
+          "nota": "12.83",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Xavier Huxtable",
+          "pais": null,
+          "nota": "12.73",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554021/rip-curl-pro-bells-beach-mens-round-two-heat-13-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111749",
+      "genero": "M",
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 14,
       "status": "encerrada",
       "surfistas": [
         {
           "nome": "Gabriel Medina",
           "pais": "BRA",
-          "nota": "10.67",
+          "nota": "12.10",
           "colete": "red",
-          "avancou": false
+          "avancou": true
         },
         {
-          "nome": "Leonardo Fioravanti",
-          "pais": "ITA",
-          "nota": "14.84",
+          "nome": "Alan Cleland",
+          "pais": "MEX",
+          "nota": "3.67",
           "colete": "blue",
-          "avancou": true
+          "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564525/lexus-pipe-masters-mens-semifinals-heat-1-full-heat-replay?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/554023/rip-curl-pro-bells-beach-mens-round-two-heat-14-full-heat-replay?jointEventId=436",
       "definida": true,
-      "data": "2026-12-19",
-      "dia_rotulo": "19/12",
+      "data": null,
+      "dia_rotulo": null,
       "horario": null,
       "quando": "encerrada",
       "estado": "encerrada"
     },
     {
-      "id": "114929",
+      "id": "111750",
       "genero": "M",
-      "rodada": "Semifinal",
-      "rodada_wsl": "Semifinals",
-      "rodada_num": 6,
-      "numero": 2,
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 15,
       "status": "encerrada",
       "surfistas": [
         {
-          "nome": "Marco Mignot",
-          "pais": "FRA",
-          "nota": "13.17",
+          "nome": "Connor O'Leary",
+          "pais": "JPN",
+          "nota": "11.97",
           "colete": "red",
           "avancou": false
         },
         {
-          "nome": "Griffin Colapinto",
-          "pais": "USA",
-          "nota": "14.67",
+          "nome": "Rio Waida",
+          "pais": "INA",
+          "nota": "13.96",
           "colete": "blue",
           "avancou": true
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564527/lexus-pipe-masters-mens-semifinals-heat-2-full-heat-replay?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/554031/rip-curl-pro-bells-beach-mens-round-two-heat-15-full-heat-replay?jointEventId=436",
       "definida": true,
-      "data": "2026-12-19",
-      "dia_rotulo": "19/12",
+      "data": null,
+      "dia_rotulo": null,
       "horario": null,
       "quando": "encerrada",
       "estado": "encerrada"
     },
     {
-      "id": "114930",
+      "id": "111751",
       "genero": "M",
-      "rodada": "Final",
-      "rodada_wsl": "Final",
-      "rodada_num": 7,
+      "rodada": "Round Two",
+      "rodada_wsl": "Round Two",
+      "rodada_num": 2,
+      "numero": 16,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Jack Robinson",
+          "pais": "AUS",
+          "nota": "5.67",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Samuel Pupo",
+          "pais": "BRA",
+          "nota": "13.77",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554033/rip-curl-pro-bells-beach-mens-round-two-heat-16-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111783",
+      "genero": "F",
+      "rodada": "Quartas de final",
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 3,
       "numero": 1,
       "status": "encerrada",
       "surfistas": [
         {
-          "nome": "Leonardo Fioravanti",
-          "pais": "ITA",
-          "nota": "15.10",
+          "nome": "Alyssa Spencer",
+          "pais": "USA",
+          "nota": "15.17",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Bettylou Sakura Johnson",
+          "pais": "HAW",
+          "nota": "10.27",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560305/rip-curl-pro-bells-beach-womens-quarterfinals-heat-1-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111752",
+      "genero": "M",
+      "rodada": "Round Three",
+      "rodada_wsl": "Round Three",
+      "rodada_num": 3,
+      "numero": 1,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Miguel Pupo",
+          "pais": "BRA",
+          "nota": "16.77",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "George Pittar",
+          "pais": "AUS",
+          "nota": "15.60",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554079/rip-curl-pro-bells-beach-mens-round-three-heat-1-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111784",
+      "genero": "F",
+      "rodada": "Quartas de final",
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 3,
+      "numero": 2,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Gabriela Bryan",
+          "pais": "HAW",
+          "nota": "15.50",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Luana Silva",
+          "pais": "BRA",
+          "nota": "7.67",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560319/rip-curl-pro-bells-beach-womens-quarterfinals-heat-2-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111753",
+      "genero": "M",
+      "rodada": "Round Three",
+      "rodada_wsl": "Round Three",
+      "rodada_num": 3,
+      "numero": 2,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Jordy Smith",
+          "pais": "RSA",
+          "nota": "12.17",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Barron Mamiya",
+          "pais": "HAW",
+          "nota": "14.00",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554080/rip-curl-pro-bells-beach-mens-round-three-heat-2-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111785",
+      "genero": "F",
+      "rodada": "Quartas de final",
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 3,
+      "numero": 3,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Molly Picklum",
+          "pais": "AUS",
+          "nota": "11.33",
+          "colete": "yellow",
+          "avancou": true
+        },
+        {
+          "nome": "Lakey Peterson",
+          "pais": "USA",
+          "nota": "5.00",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560295/rip-curl-pro-bells-beach-womens-quarterfinals-heat-3-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111754",
+      "genero": "M",
+      "rodada": "Round Three",
+      "rodada_wsl": "Round Three",
+      "rodada_num": 3,
+      "numero": 3,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Jake Marshall",
+          "pais": "USA",
+          "nota": "11.66",
           "colete": "red",
           "avancou": false
         },
         {
           "nome": "Griffin Colapinto",
           "pais": "USA",
-          "nota": "15.10",
+          "nota": "13.43",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554083/rip-curl-pro-bells-beach-mens-round-three-heat-3-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111786",
+      "genero": "F",
+      "rodada": "Quartas de final",
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 3,
+      "numero": 4,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Caitlin Simmers",
+          "pais": "USA",
+          "nota": "12.43",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Isabella Nichols",
+          "pais": "AUS",
+          "nota": "13.33",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560296/rip-curl-pro-bells-beach-womens-quarterfinals-heat-4-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111755",
+      "genero": "M",
+      "rodada": "Round Three",
+      "rodada_wsl": "Round Three",
+      "rodada_num": 3,
+      "numero": 4,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Alejo Muniz",
+          "pais": "BRA",
+          "nota": "7.00",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Kanoa Igarashi",
+          "pais": "JPN",
+          "nota": "12.67",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554085/rip-curl-pro-bells-beach-mens-round-three-heat-4-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111756",
+      "genero": "M",
+      "rodada": "Round Three",
+      "rodada_wsl": "Round Three",
+      "rodada_num": 3,
+      "numero": 5,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Yago Dora",
+          "pais": "BRA",
+          "nota": "12.67",
+          "colete": "yellow",
+          "avancou": true
+        },
+        {
+          "nome": "Marco Mignot",
+          "pais": "FRA",
+          "nota": "12.33",
           "colete": "blue",
           "avancou": false
         }
       ],
-      "replay": "https://www.worldsurfleague.com/posts/564533/lexus-pipe-masters-mens-final-full-heat-replay?jointEventId=446",
+      "replay": "https://www.worldsurfleague.com/posts/554088/rip-curl-pro-bells-beach-mens-round-three-heat-5-full-heat-replay?jointEventId=436",
       "definida": true,
-      "data": "2026-12-19",
-      "dia_rotulo": "19/12",
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111757",
+      "genero": "M",
+      "rodada": "Round Three",
+      "rodada_wsl": "Round Three",
+      "rodada_num": 3,
+      "numero": 6,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Leonardo Fioravanti",
+          "pais": "ITA",
+          "nota": "15.27",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Filipe Toledo",
+          "pais": "BRA",
+          "nota": "14.67",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554098/rip-curl-pro-bells-beach-mens-round-three-heat-6-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111758",
+      "genero": "M",
+      "rodada": "Round Three",
+      "rodada_wsl": "Round Three",
+      "rodada_num": 3,
+      "numero": 7,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Italo Ferreira",
+          "pais": "BRA",
+          "nota": "14.66",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Gabriel Medina",
+          "pais": "BRA",
+          "nota": "15.60",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554102/rip-curl-pro-bells-beach-mens-round-three-heat-7-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111759",
+      "genero": "M",
+      "rodada": "Round Three",
+      "rodada_wsl": "Round Three",
+      "rodada_num": 3,
+      "numero": 8,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Rio Waida",
+          "pais": "INA",
+          "nota": "12.80",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Samuel Pupo",
+          "pais": "BRA",
+          "nota": "15.33",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554109/rip-curl-pro-bells-beach-mens-round-three-heat-8-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111787",
+      "genero": "F",
+      "rodada": "Semifinal",
+      "rodada_wsl": "Semifinals",
+      "rodada_num": 4,
+      "numero": 1,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Alyssa Spencer",
+          "pais": "USA",
+          "nota": "14.67",
+          "colete": "red",
+          "avancou": false
+        },
+        {
+          "nome": "Gabriela Bryan",
+          "pais": "HAW",
+          "nota": "15.44",
+          "colete": "blue",
+          "avancou": true
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560309/rip-curl-pro-bells-beach-womens-semifinals-heat-1-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111760",
+      "genero": "M",
+      "rodada": "Quartas de final",
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 4,
+      "numero": 1,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Miguel Pupo",
+          "pais": "BRA",
+          "nota": "12.50",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Barron Mamiya",
+          "pais": "HAW",
+          "nota": "11.10",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560323/rip-curl-pro-bells-beach-mens-quarterfinals-heat-1-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111788",
+      "genero": "F",
+      "rodada": "Semifinal",
+      "rodada_wsl": "Semifinals",
+      "rodada_num": 4,
+      "numero": 2,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Molly Picklum",
+          "pais": "AUS",
+          "nota": "14.84",
+          "colete": "yellow",
+          "avancou": true
+        },
+        {
+          "nome": "Isabella Nichols",
+          "pais": "AUS",
+          "nota": "14.27",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560345/rip-curl-pro-bells-beach-womens-semifinals-heat-2-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111761",
+      "genero": "M",
+      "rodada": "Quartas de final",
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 4,
+      "numero": 2,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Griffin Colapinto",
+          "pais": "USA",
+          "nota": "15.00",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Kanoa Igarashi",
+          "pais": "JPN",
+          "nota": "13.03",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560349/rip-curl-pro-bells-beach-mens-quarterfinals-heat-2-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111762",
+      "genero": "M",
+      "rodada": "Quartas de final",
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 4,
+      "numero": 3,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Yago Dora",
+          "pais": "BRA",
+          "nota": "13.00",
+          "colete": "yellow",
+          "avancou": true
+        },
+        {
+          "nome": "Leonardo Fioravanti",
+          "pais": "ITA",
+          "nota": "9.00",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560342/rip-curl-pro-bells-beach-mens-quarterfinals-heat-3-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111763",
+      "genero": "M",
+      "rodada": "Quartas de final",
+      "rodada_wsl": "Quarterfinals",
+      "rodada_num": 4,
+      "numero": 4,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Gabriel Medina",
+          "pais": "BRA",
+          "nota": "17.40",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Samuel Pupo",
+          "pais": "BRA",
+          "nota": "13.93",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560310/rip-curl-pro-bells-beach-mens-quarterfinals-heat-4-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111789",
+      "genero": "F",
+      "rodada": "Final",
+      "rodada_wsl": "Final",
+      "rodada_num": 5,
+      "numero": 1,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Gabriela Bryan",
+          "pais": "HAW",
+          "nota": "14.83",
+          "colete": "blue",
+          "avancou": false
+        },
+        {
+          "nome": "Molly Picklum",
+          "pais": "AUS",
+          "nota": "8.33",
+          "colete": "yellow",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560320/rip-curl-pro-bells-beach-womens-final-heat-1-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111764",
+      "genero": "M",
+      "rodada": "Semifinal",
+      "rodada_wsl": "Semifinals",
+      "rodada_num": 5,
+      "numero": 1,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Miguel Pupo",
+          "pais": "BRA",
+          "nota": "13.67",
+          "colete": "red",
+          "avancou": true
+        },
+        {
+          "nome": "Griffin Colapinto",
+          "pais": "USA",
+          "nota": "7.50",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/554168/rip-curl-pro-bells-beach-mens-semifinals-heat-1-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111765",
+      "genero": "M",
+      "rodada": "Semifinal",
+      "rodada_wsl": "Semifinals",
+      "rodada_num": 5,
+      "numero": 2,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Yago Dora",
+          "pais": "BRA",
+          "nota": "16.33",
+          "colete": "yellow",
+          "avancou": true
+        },
+        {
+          "nome": "Gabriel Medina",
+          "pais": "BRA",
+          "nota": "16.17",
+          "colete": "blue",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560303/rip-curl-pro-bells-beach-mens-semifinals-heat-2-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
+      "horario": null,
+      "quando": "encerrada",
+      "estado": "encerrada"
+    },
+    {
+      "id": "111766",
+      "genero": "M",
+      "rodada": "Final",
+      "rodada_wsl": "Final",
+      "rodada_num": 6,
+      "numero": 1,
+      "status": "encerrada",
+      "surfistas": [
+        {
+          "nome": "Miguel Pupo",
+          "pais": "BRA",
+          "nota": "15.60",
+          "colete": "blue",
+          "avancou": false
+        },
+        {
+          "nome": "Yago Dora",
+          "pais": "BRA",
+          "nota": "13.90",
+          "colete": "yellow",
+          "avancou": false
+        }
+      ],
+      "replay": "https://www.worldsurfleague.com/posts/560334/rip-curl-pro-bells-beach-mens-final-heat-1-full-heat-replay?jointEventId=436",
+      "definida": true,
+      "data": null,
+      "dia_rotulo": null,
       "horario": null,
       "quando": "encerrada",
       "estado": "encerrada"
