@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "01/01/2027 22:30",
+  "atualizado_em": "02/01/2027 05:22",
   "evento": {
     "nome": "Rip Curl Pro Bells Beach",
     "id": "436",
@@ -19,16 +19,6 @@
   "passo_estimado_min": 39,
   "dias": [
     {
-      "data": "2027-01-01",
-      "dia": "01",
-      "mes": "01",
-      "semana": "Sex",
-      "estado": "vazio",
-      "qtd": 0,
-      "evento": null,
-      "hoje": true
-    },
-    {
       "data": "2027-01-02",
       "dia": "02",
       "mes": "01",
@@ -36,7 +26,7 @@
       "estado": "vazio",
       "qtd": 0,
       "evento": null,
-      "hoje": false
+      "hoje": true
     },
     {
       "data": "2027-01-03",
@@ -163,6 +153,16 @@
       "dia": "15",
       "mes": "01",
       "semana": "Sex",
+      "estado": "vazio",
+      "qtd": 0,
+      "evento": null,
+      "hoje": false
+    },
+    {
+      "data": "2027-01-16",
+      "dia": "16",
+      "mes": "01",
+      "semana": "Sab",
       "estado": "vazio",
       "qtd": 0,
       "evento": null,
